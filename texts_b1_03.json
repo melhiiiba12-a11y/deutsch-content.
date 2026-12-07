@@ -1,0 +1,314 @@
+[
+  {
+    "id": "t17",
+    "level": "B1",
+    "title": {
+      "darija": "الحقيبة الضايعة",
+      "arabic": "الحقيبة المفقودة",
+      "french": "La valise perdue",
+      "german": "Der verlorene Koffer"
+    },
+    "de": "Am Freitag landete Yassine um zehn Uhr abends in München. Er wollte seine Schwester besuchen, die dort studiert. Am Gepäckband wartete er lange, aber sein Koffer kam nicht. Er ging zum Schalter und erklärte, dass er einen blauen Koffer mit einem gelben Band suchte. Die Mitarbeiterin sagte freundlich, dass der Koffer wahrscheinlich in Paris geblieben war. Yassine war müde und ärgerlich, weil seine Kleidung und das Geschenk für seine Schwester im Koffer waren. Die Frau schrieb seine Adresse auf und versprach, dass man ihn am nächsten Tag anrufen würde. Tatsächlich klingelte sein Telefon am Samstagmorgen. Der Koffer war gefunden worden und wurde noch am Mittag zur Wohnung seiner Schwester gebracht. Yassine war sehr erleichtert und sagte: „Nächstes Mal packe ich ein paar Sachen ins Handgepäck!“",
+    "ar": "هبطت طائرة ياسين في ميونيخ يوم الجمعة عند العاشرة ليلاً. كان يريد زيارة أخته التي تدرس هناك. انتظر طويلاً عند حزام الأمتعة لكن حقيبته لم تصل. ذهب إلى الشباك وشرح أنه يبحث عن حقيبة زرقاء بشريط أصفر. قالت الموظفة بلطف إن الحقيبة على الأرجح بقيت في باريس. كان ياسين متعباً وغاضباً لأن ملابسه وهدية أخته كانت في الحقيبة. كتبت المرأة عنوانه ووعدته بأنهم سيتصلون به في اليوم التالي. وبالفعل رنّ هاتفه صباح السبت. لقد وُجدت الحقيبة وأُحضرت عند الظهر إلى شقة أخته. ارتاح ياسين كثيراً وقال: «في المرة القادمة سأضع بعض الأغراض في حقيبة اليد!»",
+    "fr": "Vendredi, Yassine a atterri à Munich à dix heures du soir. Il voulait rendre visite à sa sœur, qui y fait ses études. Il a longtemps attendu devant le tapis à bagages, mais sa valise n’est pas arrivée. Il est allé au guichet et a expliqué qu’il cherchait une valise bleue avec un ruban jaune. L’employée a gentiment dit que la valise était probablement restée à Paris. Yassine était fatigué et agacé, parce que ses vêtements et le cadeau pour sa sœur étaient dans la valise. La dame a noté son adresse et a promis qu’on l’appellerait le lendemain. En effet, son téléphone a sonné samedi matin. La valise avait été retrouvée et a été apportée à midi chez sa sœur. Yassine était très soulagé et a dit : « La prochaine fois, je mettrai quelques affaires dans mon bagage à main ! »",
+    "vocab": [
+      {
+        "de": "der Koffer",
+        "ar": "حقيبة سفر",
+        "fr": "valise"
+      },
+      {
+        "de": "das Gepäckband",
+        "ar": "حزام الأمتعة",
+        "fr": "tapis à bagages"
+      },
+      {
+        "de": "der Schalter",
+        "ar": "شباك",
+        "fr": "guichet"
+      },
+      {
+        "de": "erleichtert",
+        "ar": "مرتاح",
+        "fr": "soulagé"
+      },
+      {
+        "de": "das Handgepäck",
+        "ar": "حقيبة اليد",
+        "fr": "bagage à main"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum wollte Yassine nach München?",
+        "o": [
+          "Er hatte ein Vorstellungsgespräch.",
+          "Er wollte seine Schwester besuchen.",
+          "Er machte Urlaub am See."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Wo war der Koffer wahrscheinlich?",
+        "o": [
+          "in Paris",
+          "in Berlin",
+          "zu Hause"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Wann klingelte das Telefon?",
+        "o": [
+          "Freitagabend",
+          "Samstagmorgen",
+          "Sonntagmittag"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Was will Yassine nächstes Mal machen?",
+        "o": [
+          "mit dem Zug fahren",
+          "kein Geschenk mitnehmen",
+          "Sachen ins Handgepäck packen"
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "t18",
+    "level": "B1",
+    "title": {
+      "darija": "الدار الجديدة",
+      "arabic": "الشقة الجديدة",
+      "french": "Le nouvel appartement",
+      "german": "Eine neue Wohnung"
+    },
+    "de": "Salma suchte seit zwei Monaten eine Wohnung in Köln. Sie besichtigte viele Wohnungen, aber entweder waren sie zu teuer oder zu weit vom Zentrum entfernt. Eines Tages fand sie eine Anzeige im Internet: zwei Zimmer, Balkon, nur 650 Euro. Sie rief sofort an und konnte noch am selben Nachmittag einen Termin bekommen. Die Wohnung, die im dritten Stock lag, gefiel ihr sofort. Obwohl die Küche klein war, war sie sehr hell und gemütlich. Der Vermieter, der sehr nett war, erklärte ihr den Mietvertrag. Salma unterschrieb noch am selben Tag. Sie freute sich so sehr, dass sie ihrer Mutter gleich ein Foto schickte. Nächsten Monat zieht sie ein, um endlich ein eigenes Zuhause zu haben.",
+    "ar": "بحثت سلمى منذ شهرين عن شقة في كولن. زارت شققاً كثيرة لكنها كانت إما غالية جداً أو بعيدة عن المركز. وذات يوم وجدت إعلاناً على الإنترنت: غرفتان وشرفة بـ 650 يورو فقط. اتصلت فوراً وحصلت على موعد في نفس العصر. أعجبتها الشقة التي تقع في الطابق الثالث من أول نظرة. ورغم أن المطبخ صغير، فقد كان مضيئاً ومريحاً جداً. شرح لها المؤجّر، وكان لطيفاً جداً، عقد الإيجار. ووقّعت سلمى في اليوم نفسه. وفرحت كثيراً حتى أرسلت صورة لأمها فوراً. وفي الشهر القادم ستنتقل إليها لكي يكون لها أخيراً بيت خاص.",
+    "fr": "Salma cherchait depuis deux mois un appartement à Cologne. Elle en a visité beaucoup, mais ils étaient soit trop chers, soit trop loin du centre. Un jour, elle a trouvé une annonce sur Internet : deux pièces, balcon, seulement 650 euros. Elle a appelé tout de suite et a pu obtenir un rendez-vous le même après-midi. L’appartement, situé au troisième étage, lui a plu immédiatement. Bien que la cuisine soit petite, elle était très lumineuse et agréable. Le propriétaire, qui était très gentil, lui a expliqué le contrat de location. Salma a signé le jour même. Elle était si contente qu’elle a tout de suite envoyé une photo à sa mère. Le mois prochain, elle emménage pour avoir enfin un chez-soi.",
+    "vocab": [
+      {
+        "de": "die Wohnung",
+        "ar": "شقة",
+        "fr": "appartement"
+      },
+      {
+        "de": "die Anzeige",
+        "ar": "إعلان",
+        "fr": "annonce"
+      },
+      {
+        "de": "der Vermieter",
+        "ar": "المؤجّر",
+        "fr": "propriétaire"
+      },
+      {
+        "de": "der Mietvertrag",
+        "ar": "عقد الإيجار",
+        "fr": "contrat de location"
+      },
+      {
+        "de": "einziehen",
+        "ar": "انتقل للسكن",
+        "fr": "emménager"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Wie lange suchte Salma schon eine Wohnung?",
+        "o": [
+          "zwei Wochen",
+          "zwei Monate",
+          "zwei Jahre"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Wie viel kostet die Wohnung?",
+        "o": [
+          "650 Euro",
+          "560 Euro",
+          "1000 Euro"
+        ],
+        "a": 0
+      },
+      {
+        "q": "In welchem Stock liegt die Wohnung?",
+        "o": [
+          "im ersten",
+          "im dritten",
+          "im fünften"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Was schickte Salma ihrer Mutter?",
+        "o": [
+          "den Mietvertrag",
+          "eine Anzeige",
+          "ein Foto"
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "t19",
+    "level": "B1",
+    "title": {
+      "darija": "حوار: فالمطعم",
+      "arabic": "حوار: في المطعم",
+      "french": "Dialogue : au restaurant",
+      "german": "Dialog: Im Restaurant"
+    },
+    "de": "Kellner: Guten Abend! Haben Sie reserviert?\nHerr Amrani: Ja, auf den Namen Amrani, für zwei Personen.\nKellner: Perfekt, folgen Sie mir bitte. Hier ist die Speisekarte. Möchten Sie schon etwas trinken?\nHerr Amrani: Ja, bitte. Ich hätte gern ein Mineralwasser, und meine Frau möchte einen Tee.\nKellner: Sehr gern. Wissen Sie schon, was Sie essen möchten?\nFrau Amrani: Ich nehme die Gemüsesuppe und danach das Hähnchen mit Reis.\nHerr Amrani: Und ich hätte gern den Fisch. Ist er frisch?\nKellner: Natürlich, er wurde heute Morgen geliefert.\nHerr Amrani: Dann nehme ich ihn. Und könnten wir später die Rechnung bekommen?\nKellner: Selbstverständlich. Guten Appetit!",
+    "ar": "النادل: مساء الخير! هل حجزتم؟\nالسيد العمراني: نعم، باسم العمراني، لشخصين.\nالنادل: ممتاز، تفضلوا معي. هذه قائمة الطعام. هل تريدون شيئاً للشرب الآن؟\nالسيد العمراني: نعم من فضلك. أريد ماء معدنياً، وزوجتي تريد شاياً.\nالنادل: بكل سرور. هل قررتم ماذا تريدون أن تأكلوا؟\nالسيدة العمراني: سآخذ حساء الخضار ثم الدجاج مع الأرز.\nالسيد العمراني: وأنا أريد السمك. هل هو طازج؟\nالنادل: طبعاً، وصل هذا الصباح.\nالسيد العمراني: إذن سآخذه. وهل يمكننا الحصول على الفاتورة لاحقاً؟\nالنادل: بالتأكيد. بالهناء والشفاء!",
+    "fr": "Serveur : Bonsoir ! Avez-vous réservé ?\nM. Amrani : Oui, au nom d’Amrani, pour deux personnes.\nServeur : Parfait, suivez-moi s’il vous plaît. Voici la carte. Souhaitez-vous déjà boire quelque chose ?\nM. Amrani : Oui, s’il vous plaît. Je prendrais une eau minérale, et ma femme voudrait un thé.\nServeur : Avec plaisir. Savez-vous déjà ce que vous voulez manger ?\nMme Amrani : Je prends la soupe de légumes, puis le poulet au riz.\nM. Amrani : Et moi, je prendrais le poisson. Est-il frais ?\nServeur : Bien sûr, il a été livré ce matin.\nM. Amrani : Alors je le prends. Et pourrions-nous avoir l’addition plus tard ?\nServeur : Bien entendu. Bon appétit !",
+    "vocab": [
+      {
+        "de": "reservieren",
+        "ar": "حجز",
+        "fr": "réserver"
+      },
+      {
+        "de": "die Speisekarte",
+        "ar": "قائمة الطعام",
+        "fr": "carte / menu"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "الفاتورة",
+        "fr": "addition"
+      },
+      {
+        "de": "frisch",
+        "ar": "طازج",
+        "fr": "frais"
+      },
+      {
+        "de": "Guten Appetit!",
+        "ar": "بالهناء والشفاء",
+        "fr": "Bon appétit !"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Für wie viele Personen ist der Tisch reserviert?",
+        "o": [
+          "für zwei",
+          "für drei",
+          "für vier"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Was möchte Frau Amrani trinken?",
+        "o": [
+          "Wasser",
+          "Tee",
+          "Kaffee"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Was bestellt Herr Amrani?",
+        "o": [
+          "die Suppe",
+          "das Hähnchen",
+          "den Fisch"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Wann wurde der Fisch geliefert?",
+        "o": [
+          "gestern",
+          "heute Morgen",
+          "letzte Woche"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "t20",
+    "level": "B1",
+    "title": {
+      "darija": "حوار: موعد عند الطبيب",
+      "arabic": "حوار: موعد عند الطبيب",
+      "french": "Dialogue : rendez-vous médical",
+      "german": "Dialog: Termin vereinbaren"
+    },
+    "de": "Sprechstundenhilfe: Praxis Dr. Becker, guten Tag.\nNadia: Guten Tag, hier spricht Nadia Idrissi. Ich möchte einen Termin vereinbaren, weil ich seit einer Woche Rückenschmerzen habe.\nSprechstundenhilfe: Das tut mir leid. Wann könnten Sie kommen?\nNadia: Am liebsten morgen Vormittag, wenn das möglich ist.\nSprechstundenhilfe: Morgen ist leider alles voll. Ich kann Ihnen Donnerstag um 9 Uhr anbieten.\nNadia: Donnerstag passt mir gut. Muss ich etwas mitbringen?\nSprechstundenhilfe: Bitte bringen Sie Ihre Versichertenkarte mit und kommen Sie zehn Minuten früher, um das Formular auszufüllen.\nNadia: Alles klar, vielen Dank. Dann bis Donnerstag!\nSprechstundenhilfe: Gern geschehen. Auf Wiederhören!",
+    "ar": "موظفة الاستقبال: عيادة الدكتور بيكر، مرحباً.\nنادية: مرحباً، معك نادية الإدريسي. أريد حجز موعد لأنني أعاني من ألم في الظهر منذ أسبوع.\nموظفة الاستقبال: أنا آسفة لذلك. متى يمكنك الحضور؟\nنادية: يفضل غداً صباحاً إن أمكن.\nموظفة الاستقبال: للأسف غداً كل المواعيد ممتلئة. يمكنني أن أعرض عليك يوم الخميس الساعة التاسعة.\nنادية: يوم الخميس مناسب لي. هل عليّ أن أحضر شيئاً؟\nموظفة الاستقبال: من فضلك أحضري بطاقة التأمين الصحي وتعالي قبل عشر دقائق لملء الاستمارة.\nنادية: حسناً، شكراً جزيلاً. إلى يوم الخميس إذن!\nموظفة الاستقبال: على الرحب والسعة. إلى اللقاء!",
+    "fr": "Assistante : Cabinet du Dr Becker, bonjour.\nNadia : Bonjour, ici Nadia Idrissi. Je voudrais prendre rendez-vous parce que j’ai mal au dos depuis une semaine.\nAssistante : Je suis désolée. Quand pourriez-vous venir ?\nNadia : De préférence demain matin, si c’est possible.\nAssistante : Malheureusement, tout est complet demain. Je peux vous proposer jeudi à 9 heures.\nNadia : Jeudi me convient bien. Dois-je apporter quelque chose ?\nAssistante : Apportez votre carte d’assurance maladie et venez dix minutes plus tôt pour remplir le formulaire.\nNadia : Très bien, merci beaucoup. À jeudi alors !\nAssistante : Je vous en prie. Au revoir !",
+    "vocab": [
+      {
+        "de": "einen Termin vereinbaren",
+        "ar": "أخذ موعد",
+        "fr": "prendre rendez-vous"
+      },
+      {
+        "de": "die Rückenschmerzen",
+        "ar": "ألم الظهر",
+        "fr": "mal de dos"
+      },
+      {
+        "de": "die Versichertenkarte",
+        "ar": "بطاقة التأمين",
+        "fr": "carte d’assurance"
+      },
+      {
+        "de": "das Formular",
+        "ar": "استمارة",
+        "fr": "formulaire"
+      },
+      {
+        "de": "anbieten",
+        "ar": "عرض",
+        "fr": "proposer"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum ruft Nadia an?",
+        "o": [
+          "Sie hat Rückenschmerzen.",
+          "Sie hat Fieber.",
+          "Sie sucht eine Wohnung."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Wann ist der Termin?",
+        "o": [
+          "morgen früh",
+          "Donnerstag um 9 Uhr",
+          "Freitag um 10 Uhr"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Was soll Nadia mitbringen?",
+        "o": [
+          "das Formular",
+          "Geld",
+          "die Versichertenkarte"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Warum soll sie früher kommen?",
+        "o": [
+          "um das Formular auszufüllen",
+          "um zu bezahlen",
+          "um zu warten"
+        ],
+        "a": 0
+      }
+    ]
+  }
+]

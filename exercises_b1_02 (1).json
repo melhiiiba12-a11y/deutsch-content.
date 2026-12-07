@@ -1,0 +1,236 @@
+[
+  {
+    "id": "nebensaetze",
+    "level": "B1",
+    "title": {
+      "darija": "الجمل الفرعية Nebensätze",
+      "arabic": "الجمل الفرعية Nebensätze",
+      "french": "Les subordonnées",
+      "german": "Nebensätze"
+    },
+    "summary": {
+      "darija": "6 أسئلة: weil، dass، wenn، obwohl",
+      "arabic": "6 أسئلة: weil، dass، wenn، obwohl",
+      "french": "6 questions : weil, dass, wenn, obwohl",
+      "german": "6 Fragen: weil, dass, wenn, obwohl"
+    },
+    "note": {
+      "darija": "تذكير: فالجملة الفرعية الفعل المصرّف فالآخر. weil = حيت، dass = أن، wenn = إلا/ملي، obwohl = مع أن.",
+      "arabic": "تذكير: في الجملة الفرعية يأتي الفعل المصرَّف في الآخر. weil = لأنّ، dass = أنّ، wenn = إذا/عندما، obwohl = رغم أنّ.",
+      "french": "Rappel : dans la subordonnée, le verbe conjugué est en fin de phrase. weil = parce que, dass = que, wenn = si/quand, obwohl = bien que.",
+      "german": "Merke: Im Nebensatz steht das konjugierte Verb am Ende."
+    },
+    "questions": [
+      {
+        "q": "Ich lerne Deutsch, ___ ich in Berlin arbeiten möchte.",
+        "o": [
+          "weil",
+          "dass",
+          "obwohl"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich hoffe, ___ du bald kommst.",
+        "o": [
+          "weil",
+          "dass",
+          "wenn"
+        ],
+        "a": 1
+      },
+      {
+        "q": "___ es kalt ist, trage ich eine Jacke.",
+        "o": [
+          "Obwohl",
+          "Dass",
+          "Wenn"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Welcher Satz ist richtig?",
+        "o": [
+          "Ich lerne, weil ich will arbeiten.",
+          "Ich lerne, weil ich arbeiten will.",
+          "Ich lerne, weil will ich arbeiten."
+        ],
+        "a": 1
+      },
+      {
+        "q": "___ sie müde war, arbeitete sie weiter.",
+        "o": [
+          "Weil",
+          "Obwohl",
+          "Dass"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Weil es regnet, ___ ich zu Hause.",
+        "o": [
+          "bleibt",
+          "bleiben",
+          "bleibe"
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "infinitiv-zu",
+    "level": "B1",
+    "title": {
+      "darija": "المصدر مع zu",
+      "arabic": "المصدر مع zu",
+      "french": "L’infinitif avec zu",
+      "german": "Infinitiv mit zu"
+    },
+    "summary": {
+      "darija": "6 أسئلة: zu، um ... zu، ohne ... zu",
+      "arabic": "6 أسئلة: zu، um ... zu، ohne ... zu",
+      "french": "6 questions : zu, um ... zu, ohne ... zu",
+      "german": "6 Fragen: zu, um ... zu, ohne ... zu"
+    },
+    "note": {
+      "darija": "تذكير: zu + المصدر فالآخر. الأفعال المنفصلة: aufzustehen. ما كاينش zu مع können/müssen/wollen. um ... zu = باش، ohne ... zu = بلا ما.",
+      "arabic": "تذكير: zu + المصدر في الآخر. الأفعال المنفصلة: aufzustehen. لا zu بعد können/müssen/wollen. um ... zu = لكي، ohne ... zu = من دون أن.",
+      "french": "Rappel : zu + infinitif en fin de phrase. Verbes séparables : aufzustehen. Pas de zu après können/müssen/wollen. um ... zu = pour, ohne ... zu = sans.",
+      "german": "Merke: zu + Infinitiv; kein zu nach Modalverben."
+    },
+    "questions": [
+      {
+        "q": "Es ist wichtig, jeden Tag ___ lernen.",
+        "o": [
+          "um zu",
+          "für",
+          "zu"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Welcher Satz ist richtig?",
+        "o": [
+          "Ich kann gut zu schwimmen.",
+          "Ich kann gut schwimmen.",
+          "Ich kann gut um schwimmen."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Es ist schwer, früh ___.",
+        "o": [
+          "aufzustehen",
+          "zu aufstehen",
+          "auf zu stehen"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich lerne Deutsch, ___ in Deutschland zu arbeiten.",
+        "o": [
+          "ohne",
+          "für",
+          "um"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Er ging weg, ___ ein Wort zu sagen.",
+        "o": [
+          "um",
+          "ohne",
+          "damit"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Ich habe keine Lust, heute ___ kochen.",
+        "o": [
+          "zum",
+          "zu",
+          "um"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "praeteritum",
+    "level": "B1",
+    "title": {
+      "darija": "الماضي Präteritum",
+      "arabic": "الماضي Präteritum",
+      "french": "Le Präteritum",
+      "german": "Das Präteritum"
+    },
+    "summary": {
+      "darija": "6 أسئلة: war، hatte، ging، kam",
+      "arabic": "6 أسئلة: war، hatte، ging، kam",
+      "french": "6 questions : war, hatte, ging, kam",
+      "german": "6 Fragen: war, hatte, ging, kam"
+    },
+    "note": {
+      "darija": "تذكير: الأفعال العادية: الجذر + te (arbeitete). الشاذة: ging، kam، sah. و war/hatte/konnte كيتستعملو بزاف فالكلام.",
+      "arabic": "تذكير: المنتظمة: الجذر + te (arbeitete). الشاذة: ging، kam، sah. وتُستعمل war/hatte/konnte كثيراً في الكلام.",
+      "french": "Rappel : réguliers : radical + te (arbeitete). Irréguliers : ging, kam, sah. war/hatte/konnte sont très courants à l’oral.",
+      "german": "Merke: regelmäßig Stamm + te; unregelmäßig neuer Stamm."
+    },
+    "questions": [
+      {
+        "q": "Gestern ___ ich krank.",
+        "o": [
+          "war",
+          "waren",
+          "bin"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Er ___ gestern lange. (arbeiten)",
+        "o": [
+          "arbeitet",
+          "arbeitete",
+          "gearbeitet"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Wir ___ einen Film. (sehen)",
+        "o": [
+          "gesehen",
+          "sehten",
+          "sahen"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Sie ___ nach Hause. (gehen)",
+        "o": [
+          "gehte",
+          "ging",
+          "gegangen"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Ich ___ keine Zeit. (haben)",
+        "o": [
+          "hatte",
+          "habte",
+          "hattest"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Er ___ nicht kommen. (können)",
+        "o": [
+          "kannte",
+          "konnte",
+          "kann"
+        ],
+        "a": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "t15",
+    "level": "B1",
+    "title": {
+      "darija": "عند الطبيب",
+      "arabic": "عند الطبيب",
+      "french": "Chez le médecin",
+      "german": "Beim Arzt"
+    },
+    "de": "Karim fühlt sich seit drei Tagen schlecht. Er hat Kopfschmerzen und Fieber, deshalb geht er zum Arzt. Der Arzt sagt, dass er viel trinken und im Bett bleiben soll. Obwohl Karim lieber arbeiten würde, folgt er dem Rat. Wenn es ihm nächste Woche nicht besser geht, soll er wiederkommen.",
+    "ar": "يشعر كريم بتوعك منذ ثلاثة أيام. لديه صداع وحمى، لذلك يذهب إلى الطبيب. يقول الطبيب إنه يجب أن يشرب كثيراً ويبقى في السرير. ورغم أن كريم يفضّل العمل، فإنه يتبع النصيحة. وإذا لم يتحسن حاله الأسبوع القادم فعليه أن يعود.",
+    "fr": "Karim ne se sent pas bien depuis trois jours. Il a mal à la tête et de la fièvre, c’est pourquoi il va chez le médecin. Le médecin dit qu’il doit beaucoup boire et rester au lit. Bien que Karim préférerait travailler, il suit le conseil. Si cela ne va pas mieux la semaine prochaine, il doit revenir.",
+    "vocab": [
+      {
+        "de": "der Arzt",
+        "ar": "طبيب",
+        "fr": "médecin"
+      },
+      {
+        "de": "das Fieber",
+        "ar": "حمى",
+        "fr": "fièvre"
+      },
+      {
+        "de": "die Kopfschmerzen",
+        "ar": "صداع",
+        "fr": "mal de tête"
+      },
+      {
+        "de": "der Rat",
+        "ar": "نصيحة",
+        "fr": "conseil"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum geht Karim zum Arzt?",
+        "o": [
+          "Er hat Urlaub.",
+          "Er hat Kopfschmerzen und Fieber.",
+          "Er sucht Arbeit."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Was soll Karim tun?",
+        "o": [
+          "viel arbeiten",
+          "Sport machen",
+          "viel trinken und im Bett bleiben"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Wann soll er wiederkommen?",
+        "o": [
+          "wenn es nicht besser wird",
+          "morgen",
+          "nie"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "t16",
+    "level": "B1",
+    "title": {
+      "darija": "الصيف فالبحر",
+      "arabic": "الصيف على البحر",
+      "french": "L’été à la mer",
+      "german": "Sommer am Meer"
+    },
+    "de": "Früher wohnte Samira in Fès. Jeden Sommer fuhr die Familie ans Meer. Sie hatten kein Auto, deshalb nahmen sie den Zug. Samira sah zum ersten Mal das Meer und war sehr glücklich. Heute erzählt sie ihren Kindern davon, um die Erinnerung zu bewahren.",
+    "ar": "كانت سميرة تسكن سابقاً في فاس. كل صيف كانت العائلة تسافر إلى البحر. لم يكن لديهم سيارة، لذلك كانوا يستقلون القطار. رأت سميرة البحر لأول مرة وكانت سعيدة جداً. واليوم تحكي لأطفالها عن ذلك للحفاظ على الذكرى.",
+    "fr": "Autrefois, Samira habitait à Fès. Chaque été, la famille allait à la mer. Ils n’avaient pas de voiture, alors ils prenaient le train. Samira a vu la mer pour la première fois et était très heureuse. Aujourd’hui, elle en parle à ses enfants pour garder le souvenir.",
+    "vocab": [
+      {
+        "de": "das Meer",
+        "ar": "بحر",
+        "fr": "mer"
+      },
+      {
+        "de": "der Zug",
+        "ar": "قطار",
+        "fr": "train"
+      },
+      {
+        "de": "die Erinnerung",
+        "ar": "ذكرى",
+        "fr": "souvenir"
+      },
+      {
+        "de": "früher",
+        "ar": "سابقاً",
+        "fr": "autrefois"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Wo wohnte Samira früher?",
+        "o": [
+          "in Rabat",
+          "in Fès",
+          "in Berlin"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Wie fuhr die Familie ans Meer?",
+        "o": [
+          "mit dem Bus",
+          "mit dem Auto",
+          "mit dem Zug"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Warum erzählt Samira heute davon?",
+        "o": [
+          "um die Erinnerung zu bewahren",
+          "weil sie Geld braucht",
+          "ohne Grund"
+        ],
+        "a": 0
+      }
+    ]
+  }
+]

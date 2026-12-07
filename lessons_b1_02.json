@@ -1,0 +1,329 @@
+[
+  {
+    "id": "b1_04",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "الجمل الفرعية Nebensätze",
+      "arabic": "الجمل الفرعية Nebensätze",
+      "french": "Les subordonnées",
+      "german": "Nebensätze"
+    },
+    "summary": {
+      "darija": "weil، dass، wenn، obwohl",
+      "arabic": "weil، dass، wenn، obwohl",
+      "french": "weil, dass, wenn, obwohl",
+      "german": "weil, dass, wenn, obwohl"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الجملة الفرعية (Nebensatz) كتبدا بـ weil (حيت) ولا dass (أن)، والفعل المصرّف كيمشي لآخر الجملة. وكنحطو فاصلة قبلها.",
+          "arabic": "تبدأ الجملة الفرعية (Nebensatz) بأداة مثل weil (لأنّ) أو dass (أنّ)، ويذهب الفعل المصرَّف إلى آخر الجملة. وتوضع فاصلة قبلها.",
+          "french": "La subordonnée (Nebensatz) commence par weil (parce que) ou dass (que) et le verbe conjugué part en fin de phrase. On met une virgule avant.",
+          "german": "Nebensatz mit weil/dass: konjugiertes Verb am Ende, Komma davor."
+        },
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+            "ar": "أتعلم الألمانية لأنني أريد العمل في ألمانيا.",
+            "fr": "J’apprends l’allemand parce que je veux travailler en Allemagne."
+          },
+          {
+            "de": "Ich bleibe zu Hause, weil es regnet.",
+            "ar": "أبقى في البيت لأن الجو ماطر.",
+            "fr": "Je reste à la maison parce qu’il pleut."
+          },
+          {
+            "de": "Er sagt, dass er heute keine Zeit hat.",
+            "ar": "يقول إنه لا يملك وقتاً اليوم.",
+            "fr": "Il dit qu’il n’a pas le temps aujourd’hui."
+          },
+          {
+            "de": "Ich glaube, dass sie recht hat.",
+            "ar": "أعتقد أنها محقة.",
+            "fr": "Je crois qu’elle a raison."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "wenn معناها «إلا» ولا «ملي» (كل مرة كيوقع الشي)، و obwohl معناها «مع أن» وكتعبر على تناقض. الفعل ديما فالآخر.",
+          "arabic": "wenn تعني «إذا» أو «كلما»، و obwohl تعني «رغم أنّ» وتعبّر عن تناقض. والفعل دائماً في الآخر.",
+          "french": "wenn = si / quand (à chaque fois), obwohl = bien que, pour exprimer une opposition. Le verbe est toujours à la fin.",
+          "german": "wenn = Bedingung/Wiederholung; obwohl = Gegensatz. Verb am Ende."
+        },
+        "examples": [
+          {
+            "de": "Wenn ich Zeit habe, besuche ich dich.",
+            "ar": "إذا كان عندي وقت أزورك.",
+            "fr": "Si j’ai le temps, je te rends visite."
+          },
+          {
+            "de": "Wenn es kalt ist, trinke ich Tee.",
+            "ar": "عندما يكون الجو بارداً أشرب الشاي.",
+            "fr": "Quand il fait froid, je bois du thé."
+          },
+          {
+            "de": "Obwohl er müde ist, arbeitet er weiter.",
+            "ar": "رغم أنه متعب يواصل العمل.",
+            "fr": "Bien qu’il soit fatigué, il continue de travailler."
+          },
+          {
+            "de": "Wir gehen spazieren, obwohl es regnet.",
+            "ar": "نخرج للتنزه رغم أن الجو ماطر.",
+            "fr": "Nous allons nous promener bien qu’il pleuve."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا بدينا بالجملة الفرعية، الجملة الرئيسية كيبدا فيها الفعل مباشرة: Weil es regnet, bleibe ich. الأفعال المنفصلة كيتجمعو فالآخر، وفالـ Perfekt الفعل المساعد (ist/hat) هو اللخر.",
+          "arabic": "إذا بدأنا بالجملة الفرعية فإن الجملة الرئيسية يبدأ فيها الفعل مباشرة: Weil es regnet, bleibe ich. والأفعال المنفصلة تتصل في الآخر، وفي Perfekt يأتي الفعل المساعد (ist/hat) أخيراً.",
+          "french": "Si la subordonnée est en premier, le verbe de la principale vient tout de suite après : Weil es regnet, bleibe ich. Les verbes séparables se recollent à la fin ; au Perfekt, l’auxiliaire (ist/hat) est en dernier.",
+          "german": "Nebensatz zuerst → Verb direkt danach. Trennbare Verben am Ende zusammen; Perfekt: Hilfsverb ganz am Ende."
+        },
+        "examples": [
+          {
+            "de": "Weil es regnet, bleibe ich zu Hause.",
+            "ar": "لأن الجو ماطر، أبقى في البيت.",
+            "fr": "Comme il pleut, je reste à la maison."
+          },
+          {
+            "de": "Obwohl sie wenig Geld hat, kauft sie ein Geschenk.",
+            "ar": "رغم أن مالها قليل، تشتري هدية.",
+            "fr": "Bien qu’elle ait peu d’argent, elle achète un cadeau."
+          },
+          {
+            "de": "Ich weiß, dass er morgen ankommt.",
+            "ar": "أعرف أنه سيصل غداً.",
+            "fr": "Je sais qu’il arrive demain."
+          },
+          {
+            "de": "Ich weiß, dass er gestern gekommen ist.",
+            "ar": "أعرف أنه جاء أمس.",
+            "fr": "Je sais qu’il est venu hier."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_05",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "المصدر مع zu Infinitiv mit zu",
+      "arabic": "المصدر مع zu Infinitiv mit zu",
+      "french": "L’infinitif avec zu",
+      "german": "Infinitiv mit zu"
+    },
+    "summary": {
+      "darija": "zu + Infinitiv، um ... zu، ohne ... zu",
+      "arabic": "zu + Infinitiv، um ... zu، ohne ... zu",
+      "french": "zu + infinitif, um ... zu, ohne ... zu",
+      "german": "zu + Infinitiv, um ... zu, ohne ... zu"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "بعد بزاف د التعابير (Es ist wichtig, ich habe Lust, ich hoffe...) كنزيدو zu قبل المصدر، والمصدر كيكون فآخر الجملة، وكاين فاصلة قبلو.",
+          "arabic": "بعد كثير من التعابير (Es ist wichtig, ich habe Lust, ich hoffe...) نضيف zu قبل المصدر، ويأتي المصدر في آخر الجملة مع فاصلة قبله.",
+          "french": "Après beaucoup d’expressions (Es ist wichtig, ich habe Lust, ich hoffe...), on met zu devant l’infinitif, qui se place en fin de phrase, avec une virgule avant.",
+          "german": "Nach vielen Ausdrücken steht zu + Infinitiv am Satzende, davor ein Komma."
+        },
+        "examples": [
+          {
+            "de": "Es ist wichtig, jeden Tag zu lernen.",
+            "ar": "من المهم أن نتعلم كل يوم.",
+            "fr": "Il est important d’apprendre chaque jour."
+          },
+          {
+            "de": "Ich habe keine Lust, heute zu kochen.",
+            "ar": "ما عنديش رغبة نطيب اليوم.",
+            "fr": "Je n’ai pas envie de cuisiner aujourd’hui."
+          },
+          {
+            "de": "Er hofft, bald eine Arbeit zu finden.",
+            "ar": "يأمل أن يجد عملاً قريباً.",
+            "fr": "Il espère trouver bientôt du travail."
+          },
+          {
+            "de": "Sie versucht, pünktlich zu sein.",
+            "ar": "تحاول أن تكون دقيقة في الموعد.",
+            "fr": "Elle essaie d’être à l’heure."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الأفعال المنفصلة (aufstehen، anrufen، einkaufen) كنحطو zu فالوسط بين البادئة والفعل: aufzustehen، anzurufen. ومع الأفعال الناقصة (können، müssen، wollen) ما كنستعملوش zu.",
+          "arabic": "مع الأفعال المنفصلة (aufstehen، anrufen، einkaufen) تدخل zu بين البادئة والفعل: aufzustehen، anzurufen. ومع الأفعال المساعدة للشرط (können، müssen، wollen) لا نستعمل zu.",
+          "french": "Avec les verbes séparables (aufstehen, anrufen, einkaufen), zu s’intercale entre le préfixe et le verbe : aufzustehen, anzurufen. Après les verbes modaux (können, müssen, wollen), on n’utilise pas zu.",
+          "german": "Trennbare Verben: zu steht in der Mitte (aufzustehen). Nach Modalverben steht kein zu."
+        },
+        "examples": [
+          {
+            "de": "Es ist schwer, früh aufzustehen.",
+            "ar": "من الصعب الاستيقاظ باكراً.",
+            "fr": "Il est difficile de se lever tôt."
+          },
+          {
+            "de": "Ich vergesse nie, dich anzurufen.",
+            "ar": "لا أنسى أبداً أن أتصل بك.",
+            "fr": "Je n’oublie jamais de t’appeler."
+          },
+          {
+            "de": "Sie hat vor, morgen einzukaufen.",
+            "ar": "تنوي التسوق غداً.",
+            "fr": "Elle compte faire les courses demain."
+          },
+          {
+            "de": "Ich kann gut schwimmen.",
+            "ar": "أستطيع السباحة جيداً.",
+            "fr": "Je sais bien nager."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "um ... zu كتعني «باش / من أجل»، و ohne ... zu كتعني «بلا ما». الجملتين كيحتاجو نفس الفاعل.",
+          "arabic": "um ... zu تعني «من أجل / لكي»، و ohne ... zu تعني «من دون أن». ويجب أن يكون الفاعل نفسه في الجملتين.",
+          "french": "um ... zu = pour / afin de, ohne ... zu = sans. Le sujet doit être le même dans les deux parties.",
+          "german": "um ... zu = Zweck; ohne ... zu = ohne dass etwas passiert. Gleiches Subjekt."
+        },
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+            "ar": "أتعلم الألمانية من أجل العمل في ألمانيا.",
+            "fr": "J’apprends l’allemand pour travailler en Allemagne."
+          },
+          {
+            "de": "Wir sparen Geld, um ein Auto zu kaufen.",
+            "ar": "ندّخر المال لشراء سيارة.",
+            "fr": "Nous économisons pour acheter une voiture."
+          },
+          {
+            "de": "Er geht weg, ohne ein Wort zu sagen.",
+            "ar": "يذهب دون أن يقول كلمة.",
+            "fr": "Il part sans dire un mot."
+          },
+          {
+            "de": "Sie ging, ohne sich zu verabschieden.",
+            "ar": "ذهبت دون أن تودّع.",
+            "fr": "Elle est partie sans dire au revoir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_06",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "الماضي Präteritum",
+      "arabic": "الماضي Präteritum",
+      "french": "Le prétérit (Präteritum)",
+      "german": "Das Präteritum"
+    },
+    "summary": {
+      "darija": "ging، kam، war، hatte...",
+      "arabic": "ging، kam، war، hatte...",
+      "french": "ging, kam, war, hatte...",
+      "german": "ging, kam, war, hatte ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الأفعال العادية: الجذر + te: machen ← ich machte، du machtest، er machte، wir machten، ihr machtet، sie machten.",
+          "arabic": "الأفعال المنتظمة: الجذر + te: machen ← ich machte، du machtest، er machte، wir machten، ihr machtet، sie machten.",
+          "french": "Verbes réguliers : radical + te : machen → ich machte, du machtest, er machte, wir machten, ihr machtet, sie machten.",
+          "german": "Regelmäßige Verben: Stamm + te (machte, machtest, machte ...)."
+        },
+        "examples": [
+          {
+            "de": "Er arbeitete gestern lange.",
+            "ar": "اشتغل أمس طويلاً.",
+            "fr": "Il a travaillé longtemps hier."
+          },
+          {
+            "de": "Wir spielten Fußball.",
+            "ar": "لعبنا كرة القدم.",
+            "fr": "Nous avons joué au football."
+          },
+          {
+            "de": "Sie wohnte in Berlin.",
+            "ar": "كانت تسكن في برلين.",
+            "fr": "Elle habitait à Berlin."
+          },
+          {
+            "de": "Ich lernte Deutsch in Rabat.",
+            "ar": "تعلمت الألمانية في الرباط.",
+            "fr": "J’ai appris l’allemand à Rabat."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الأفعال الشاذة كيتبدل الجذر ديالها وخاص تحفظهم: gehen ← ging، kommen ← kam، sehen ← sah، schreiben ← schrieb، essen ← aß، fahren ← fuhr.",
+          "arabic": "الأفعال الشاذة يتغير جذرها ويجب حفظها: gehen ← ging، kommen ← kam، sehen ← sah، schreiben ← schrieb، essen ← aß، fahren ← fuhr.",
+          "french": "Les verbes irréguliers changent de radical et s’apprennent par cœur : gehen → ging, kommen → kam, sehen → sah, schreiben → schrieb, essen → aß, fahren → fuhr.",
+          "german": "Unregelmäßige Verben haben einen neuen Stamm: ging, kam, sah, schrieb, aß, fuhr."
+        },
+        "examples": [
+          {
+            "de": "Gestern ging ich ins Kino.",
+            "ar": "أمس ذهبت إلى السينما.",
+            "fr": "Hier, je suis allé au cinéma."
+          },
+          {
+            "de": "Er kam spät nach Hause.",
+            "ar": "وصل متأخراً إلى البيت.",
+            "fr": "Il est rentré tard à la maison."
+          },
+          {
+            "de": "Wir sahen einen Film.",
+            "ar": "شاهدنا فيلماً.",
+            "fr": "Nous avons vu un film."
+          },
+          {
+            "de": "Sie schrieb einen Brief.",
+            "ar": "كتبت رسالة.",
+            "fr": "Elle a écrit une lettre."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "sein وhaben والأفعال الناقصة (können، müssen، wollen) كنستعملو فيهم Präteritum حتى فالكلام اليومي: ich war، ich hatte، ich konnte. أما باقي الأفعال فالكلام كيستعمل Perfekt، و Präteritum كيبان فالكتابة والحكايات.",
+          "arabic": "مع sein وhaben والأفعال المساعدة للشرط (können، müssen، wollen) نستعمل Präteritum حتى في الحديث اليومي: ich war، ich hatte، ich konnte. أما باقي الأفعال فيُستعمل Perfekt في الكلام، وPräteritum في الكتابة والحكايات.",
+          "french": "Avec sein, haben et les modaux (können, müssen, wollen), on utilise le Präteritum même à l’oral : ich war, ich hatte, ich konnte. Pour les autres verbes, l’oral préfère le Perfekt ; le Präteritum est fréquent à l’écrit et dans les récits.",
+          "german": "sein, haben, Modalverben: meist Präteritum, auch mündlich. Andere Verben mündlich oft Perfekt."
+        },
+        "examples": [
+          {
+            "de": "Ich war gestern müde.",
+            "ar": "كنت متعباً أمس.",
+            "fr": "J’étais fatigué hier."
+          },
+          {
+            "de": "Wir hatten viel Arbeit.",
+            "ar": "كان عندنا عمل كثير.",
+            "fr": "Nous avions beaucoup de travail."
+          },
+          {
+            "de": "Er konnte nicht kommen.",
+            "ar": "لم يستطع أن يأتي.",
+            "fr": "Il n’a pas pu venir."
+          },
+          {
+            "de": "Sie wollte nach Hause gehen.",
+            "ar": "أرادت أن تذهب إلى البيت.",
+            "fr": "Elle voulait rentrer chez elle."
+          }
+        ]
+      }
+    ]
+  }
+]
