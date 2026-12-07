@@ -1,0 +1,185 @@
+[
+  {
+    "id": "b1_01",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "المبني للمجهول Passiv",
+      "arabic": "المبني للمجهول Passiv",
+      "french": "Le passif (Passiv)",
+      "german": "Das Passiv"
+    },
+    "summary": {
+      "darija": "wird gebaut، wurde geschickt...",
+      "arabic": "wird gebaut، wurde geschickt...",
+      "french": "wird gebaut, wurde geschickt...",
+      "german": "wird gebaut, wurde geschickt ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الـ Passiv كنستعملوه ملي ما كيهمناش شكون دار الفعل. الصيغة: werden (مصرّف) + Partizip II فآخر الجملة. المفعول به ديال الجملة العادية كيولي هو الفاعل: Der Koch kocht die Suppe ← Die Suppe wird gekocht.",
+          "arabic": "نستعمل Passiv عندما لا يهمنا من قام بالفعل. الصيغة: werden (مصرَّف) + Partizip II في آخر الجملة. ويصبح مفعول الجملة المعلومة فاعلاً: Der Koch kocht die Suppe ← Die Suppe wird gekocht.",
+          "french": "Le Passiv s’utilise quand l’auteur de l’action n’est pas important. Formation : werden (conjugué) + Partizip II en fin de phrase. Le complément d’objet devient sujet : Der Koch kocht die Suppe → Die Suppe wird gekocht.",
+          "german": "Passiv: werden + Partizip II am Ende. Das Akkusativ-Objekt wird zum Subjekt."
+        },
+        "examples": [
+          { "de": "Das Haus wird gebaut.", "ar": "يُبنى البيت.", "fr": "La maison est en construction." },
+          { "de": "Die Suppe wird gekocht.", "ar": "يُطبخ الحساء.", "fr": "La soupe est préparée." },
+          { "de": "Hier wird Deutsch gesprochen.", "ar": "هنا تُتحدث الألمانية.", "fr": "Ici, on parle allemand." },
+          { "de": "Die Tür wird um acht Uhr geöffnet.", "ar": "يُفتح الباب في الثامنة.", "fr": "La porte est ouverte à huit heures." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "werden: ich werde، du wirst، er wird، wir werden، ihr werdet، sie werden. باش نذكرو الفاعل كنستعملو von + Dativ. مع الجمع: Die Bücher werden gelesen.",
+          "arabic": "werden: ich werde، du wirst، er wird، wir werden، ihr werdet، sie werden. ولذكر الفاعل نستعمل von + Dativ. ومع الجمع: Die Bücher werden gelesen.",
+          "french": "werden : ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden. Pour nommer l’agent : von + datif. Au pluriel : Die Bücher werden gelesen.",
+          "german": "werden konjugieren; Urheber mit von + Dativ."
+        },
+        "examples": [
+          { "de": "Die Briefe werden von der Sekretärin geschrieben.", "ar": "تُكتب الرسائل من طرف السكرتيرة.", "fr": "Les lettres sont écrites par la secrétaire." },
+          { "de": "Das Auto wird von meinem Vater repariert.", "ar": "تُصلَّح السيارة من طرف أبي.", "fr": "La voiture est réparée par mon père." },
+          { "de": "Wir werden zum Essen eingeladen.", "ar": "نُدعى إلى الأكل.", "fr": "Nous sommes invités à manger." },
+          { "de": "Ich werde morgen angerufen.", "ar": "سيُتصل بي غداً.", "fr": "On m’appellera demain." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "للماضي: wurde + Partizip II (Präteritum Passiv)، وكنستعملوه بزاف فالكتابة والتاريخ. الجمع: wurden.",
+          "arabic": "للماضي: wurde + Partizip II (Präteritum Passiv)، ويُستعمل كثيراً في الكتابة والتاريخ. والجمع: wurden.",
+          "french": "Au passé : wurde + Partizip II (Präteritum Passiv), très courant à l’écrit et pour l’histoire. Pluriel : wurden.",
+          "german": "Vergangenheit: wurde/wurden + Partizip II."
+        },
+        "examples": [
+          { "de": "Das Haus wurde 1990 gebaut.", "ar": "بُني البيت سنة 1990.", "fr": "La maison a été construite en 1990." },
+          { "de": "Die Stadt wurde im Krieg zerstört.", "ar": "دُمّرت المدينة في الحرب.", "fr": "La ville a été détruite pendant la guerre." },
+          { "de": "Der Brief wurde gestern geschickt.", "ar": "أُرسلت الرسالة أمس.", "fr": "La lettre a été envoyée hier." },
+          { "de": "Wann wurde das Telefon erfunden?", "ar": "متى اخترع الهاتف؟", "fr": "Quand le téléphone a-t-il été inventé ?" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_02",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "Konjunktiv II (التمني والأدب)",
+      "arabic": "Konjunktiv II (التمني والأدب)",
+      "french": "Le Konjunktiv II",
+      "german": "Der Konjunktiv II"
+    },
+    "summary": {
+      "darija": "hätte، wäre، würde + Infinitiv",
+      "arabic": "hätte، wäre، würde + Infinitiv",
+      "french": "hätte, wäre, würde + infinitif",
+      "german": "hätte, wäre, würde + Infinitiv"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "كنستعملو Konjunktiv II للأمنيات وللأدب. أهم الصيغ: haben ← hätte، hättest، hätte، hätten، hättet، hätten. sein ← wäre، wärst، wäre، wären، wärt، wären.",
+          "arabic": "نستعمل Konjunktiv II للأمنيات وللتأدب. أهم الصيغ: haben ← hätte، hättest، hätte، hätten، hättet، hätten. sein ← wäre، wärst، wäre، wären، wärt، wären.",
+          "french": "Le Konjunktiv II sert à exprimer des souhaits et la politesse. Formes essentielles : haben → hätte, hättest, hätte, hätten, hättet, hätten. sein → wäre, wärst, wäre, wären, wärt, wären.",
+          "german": "Wünsche und Höflichkeit: hätte, wäre."
+        },
+        "examples": [
+          { "de": "Ich hätte gern einen Kaffee.", "ar": "أودّ قهوة.", "fr": "Je voudrais un café." },
+          { "de": "Ich wäre gern Arzt.", "ar": "أتمنى لو كنت طبيباً.", "fr": "J’aimerais être médecin." },
+          { "de": "Hättest du Zeit?", "ar": "هل يمكن أن يكون عندك وقت؟", "fr": "Aurais-tu le temps ?" },
+          { "de": "Wir wären gern in Berlin.", "ar": "نتمنى لو كنا في برلين.", "fr": "Nous aimerions être à Berlin." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع باقي الأفعال كنستعملو würde + Infinitiv فآخر الجملة. وللطلب المؤدب: Würden Sie ...؟ Könnten Sie ...؟",
+          "arabic": "مع بقية الأفعال نستعمل würde + Infinitiv في آخر الجملة. وللطلب المهذب: Würden Sie ...؟ Könnten Sie ...؟",
+          "french": "Avec les autres verbes, on utilise würde + infinitif en fin de phrase. Pour une demande polie : Würden Sie ... ? Könnten Sie ... ?",
+          "german": "würde + Infinitiv; höfliche Bitten: Würden Sie ...? Könnten Sie ...?"
+        },
+        "examples": [
+          { "de": "Würden Sie mir bitte helfen?", "ar": "هل تتفضل بمساعدتي؟", "fr": "Pourriez-vous m’aider, s’il vous plaît ?" },
+          { "de": "Könnten Sie das wiederholen?", "ar": "هل يمكنكم إعادة ذلك؟", "fr": "Pourriez-vous répéter cela ?" },
+          { "de": "Ich würde gern nach Deutschland fahren.", "ar": "أودّ السفر إلى ألمانيا.", "fr": "J’aimerais aller en Allemagne." },
+          { "de": "Er würde gern mehr schlafen.", "ar": "هو يودّ أن ينام أكثر.", "fr": "Il aimerait dormir davantage." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich kommen (لو كان عندي وقت...). والنصيحة: An deiner Stelle würde ich ... (لو كنت بلاصتك...).",
+          "arabic": "الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich kommen (لو كان عندي وقت...). والنصيحة: An deiner Stelle würde ich ... (لو كنت مكانك...).",
+          "french": "Condition irréelle : Wenn ich Zeit hätte, würde ich kommen (si j’avais le temps...). Conseil : An deiner Stelle würde ich ... (à ta place, je...).",
+          "german": "Irreale Bedingung: Wenn ich Zeit hätte, würde ich kommen. Ratschlag: An deiner Stelle würde ich ..."
+        },
+        "examples": [
+          { "de": "Wenn ich Zeit hätte, würde ich dich besuchen.", "ar": "لو كان عندي وقت لزرتك.", "fr": "Si j’avais le temps, je te rendrais visite." },
+          { "de": "Wenn ich reich wäre, würde ich die Welt sehen.", "ar": "لو كنت غنياً لرأيت العالم.", "fr": "Si j’étais riche, je verrais le monde." },
+          { "de": "An deiner Stelle würde ich zum Arzt gehen.", "ar": "لو كنت مكانك لذهبت إلى الطبيب.", "fr": "À ta place, j’irais chez le médecin." },
+          { "de": "Wenn ich du wäre, würde ich mehr lernen.", "ar": "لو كنت مكانك لدرست أكثر.", "fr": "Si j’étais toi, j’étudierais plus." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_03",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "الجمل الموصولة Relativsätze",
+      "arabic": "الجمل الموصولة Relativsätze",
+      "french": "Les propositions relatives",
+      "german": "Relativsätze"
+    },
+    "summary": {
+      "darija": "der Mann, der ... / die Frau, die ...",
+      "arabic": "der Mann, der ... / die Frau, die ...",
+      "french": "der Mann, der ... / die Frau, die ...",
+      "german": "der Mann, der ... / die Frau, die ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الاسم الموصول (اللي) كيكون بحال der/die/das/die. الجنس والعدد كيجيو من الاسم قبلو، والحالة كتجي من دورو فالجملة الفرعية. الفعل فالآخر، وكاين فاصلة.",
+          "arabic": "الاسم الموصول (الذي) يشبه der/die/das/die. الجنس والعدد من الاسم السابق، والحالة من دوره في الجملة الفرعية. الفعل في الآخر مع فاصلة.",
+          "french": "Le pronom relatif ressemble à der/die/das/die. Le genre et le nombre viennent du nom précédent, le cas vient de son rôle dans la relative. Verbe en fin de phrase, avec une virgule.",
+          "german": "Relativpronomen: Genus und Numerus vom Bezugswort, Kasus aus dem Nebensatz; Verb am Ende."
+        },
+        "examples": [
+          { "de": "Das ist der Mann, der neben mir wohnt.", "ar": "هذا هو الرجل الذي يسكن بجانبي.", "fr": "C’est l’homme qui habite à côté de moi." },
+          { "de": "Die Frau, die dort arbeitet, ist meine Lehrerin.", "ar": "المرأة التي تعمل هناك هي معلمتي.", "fr": "La femme qui travaille là-bas est ma professeure." },
+          { "de": "Das Kind, das spielt, ist mein Neffe.", "ar": "الطفل الذي يلعب هو ابن أخي.", "fr": "L’enfant qui joue est mon neveu." },
+          { "de": "Die Bücher, die auf dem Tisch liegen, sind neu.", "ar": "الكتب التي على الطاولة جديدة.", "fr": "Les livres qui sont sur la table sont neufs." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كان الاسم الموصول هو المفعول به (Akkusativ)، المذكر كيولي den: der Film, den ich gesehen habe. باقي الأجناس كيبقاو بحالهم.",
+          "arabic": "إذا كان الاسم الموصول مفعولاً به (Akkusativ) يصبح المذكر den: der Film, den ich gesehen habe. أما بقية الأجناس فلا تتغير.",
+          "french": "Si le pronom relatif est complément d’objet (accusatif), le masculin devient den : der Film, den ich gesehen habe. Les autres genres ne changent pas.",
+          "german": "Akkusativ: nur maskulin ändert sich: den."
+        },
+        "examples": [
+          { "de": "Der Film, den ich gesehen habe, war toll.", "ar": "الفيلم الذي شاهدته كان رائعاً.", "fr": "Le film que j’ai vu était génial." },
+          { "de": "Die Frau, die ich kenne, wohnt in Rabat.", "ar": "المرأة التي أعرفها تسكن في الرباط.", "fr": "La femme que je connais habite à Rabat." },
+          { "de": "Das Auto, das er kauft, ist rot.", "ar": "السيارة التي يشتريها حمراء.", "fr": "La voiture qu’il achète est rouge." },
+          { "de": "Der Tee, den du trinkst, ist heiß.", "ar": "الشاي الذي تشربه ساخن.", "fr": "Le thé que tu bois est chaud." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فـ Dativ: dem (مذكر/محايد)، der (مؤنث)، denen (جمع). ومع حروف الجر: in der Stadt ← die Stadt, in der ich wohne.",
+          "arabic": "في Dativ: dem (مذكر/محايد)، der (مؤنث)، denen (جمع). ومع حروف الجر: in der Stadt ← die Stadt, in der ich wohne.",
+          "french": "Au datif : dem (masc./neutre), der (fém.), denen (pluriel). Avec une préposition : in der Stadt → die Stadt, in der ich wohne.",
+          "german": "Dativ: dem, der, denen; mit Präposition: die Stadt, in der ich wohne."
+        },
+        "examples": [
+          { "de": "Der Mann, dem ich helfe, ist alt.", "ar": "الرجل الذي أساعده كبير في السن.", "fr": "L’homme que j’aide est âgé." },
+          { "de": "Die Frau, der ich das Buch gebe, ist meine Nachbarin.", "ar": "المرأة التي أعطيها الكتاب جارتي.", "fr": "La femme à qui je donne le livre est ma voisine." },
+          { "de": "Das ist die Stadt, in der ich wohne.", "ar": "هذه هي المدينة التي أسكن فيها.", "fr": "C’est la ville dans laquelle j’habite." },
+          { "de": "Die Kinder, denen wir helfen, lernen Deutsch.", "ar": "الأطفال الذين نساعدهم يتعلمون الألمانية.", "fr": "Les enfants que nous aidons apprennent l’allemand." }
+        ]
+      }
+    ]
+  }
+]

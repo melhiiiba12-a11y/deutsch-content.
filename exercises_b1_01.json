@@ -1,0 +1,92 @@
+[
+  {
+    "id": "passiv",
+    "level": "B1",
+    "title": {
+      "darija": "المبني للمجهول Passiv",
+      "arabic": "المبني للمجهول Passiv",
+      "french": "Le passif",
+      "german": "Das Passiv"
+    },
+    "summary": {
+      "darija": "6 أسئلة: wird، werden، wurde",
+      "arabic": "6 أسئلة: wird، werden، wurde",
+      "french": "6 questions : wird, werden, wurde",
+      "german": "6 Fragen: wird, werden, wurde"
+    },
+    "note": {
+      "darija": "تذكير: Passiv = werden + Partizip II فالأخر. الماضي: wurde/wurden + Partizip II. الفاعل: von + Dativ.",
+      "arabic": "تذكير: Passiv = werden + Partizip II في الآخر. الماضي: wurde/wurden + Partizip II. الفاعل: von + Dativ.",
+      "french": "Rappel : Passiv = werden + Partizip II en fin de phrase. Passé : wurde/wurden + Partizip II. Agent : von + datif.",
+      "german": "Merke: werden + Partizip II; Vergangenheit: wurde/wurden + Partizip II; Urheber: von + Dativ."
+    },
+    "questions": [
+      { "q": "Das Haus ___ gebaut. (Präsens)", "o": ["wird", "wurde", "ist"], "a": 0 },
+      { "q": "Die Bücher ___ gelesen. (Präsens)", "o": ["wird", "werden", "wirst"], "a": 1 },
+      { "q": "Hier ___ Deutsch gesprochen.", "o": ["wird", "wirst", "werden"], "a": 0 },
+      { "q": "Die Suppe wird von der Mutter ___.", "o": ["kochen", "gekocht", "kocht"], "a": 1 },
+      { "q": "Das Haus ___ 1990 gebaut. (Präteritum)", "o": ["wird", "wurde", "wurden"], "a": 1 },
+      { "q": "Die Briefe werden ___ der Sekretärin geschrieben.", "o": ["von", "mit", "bei"], "a": 0 }
+    ]
+  },
+  {
+    "id": "konjunktiv2",
+    "level": "B1",
+    "title": {
+      "darija": "Konjunktiv II",
+      "arabic": "Konjunktiv II",
+      "french": "Konjunktiv II",
+      "german": "Konjunktiv II"
+    },
+    "summary": {
+      "darija": "6 أسئلة: hätte، wäre، würde",
+      "arabic": "6 أسئلة: hätte، wäre، würde",
+      "french": "6 questions : hätte, wäre, würde",
+      "german": "6 Fragen: hätte, wäre, würde"
+    },
+    "note": {
+      "darija": "تذكير: hätte (من haben)، wäre (من sein)، würde + Infinitiv. الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich kommen.",
+      "arabic": "تذكير: hätte (من haben)، wäre (من sein)، würde + Infinitiv. الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich kommen.",
+      "french": "Rappel : hätte (haben), wäre (sein), würde + infinitif. Condition irréelle : Wenn ich Zeit hätte, würde ich kommen.",
+      "german": "Merke: hätte, wäre, würde + Infinitiv. Irreale Bedingung: Wenn ich Zeit hätte, würde ich kommen."
+    },
+    "questions": [
+      { "q": "Ich ___ gern einen Kaffee.", "o": ["hätte", "habe", "hatte"], "a": 0 },
+      { "q": "Ich ___ gern Arzt.", "o": ["wäre", "bin", "war"], "a": 0 },
+      { "q": "___ Sie mir bitte helfen?", "o": ["Würden", "Wurden", "Werden"], "a": 0 },
+      { "q": "Wenn ich Zeit ___, würde ich kommen.", "o": ["habe", "hätte", "hatte"], "a": 1 },
+      { "q": "Wenn ich reich ___, würde ich reisen.", "o": ["bin", "wäre", "war"], "a": 1 },
+      { "q": "An deiner Stelle ___ ich zum Arzt gehen.", "o": ["würde", "werde", "wurde"], "a": 0 }
+    ]
+  },
+  {
+    "id": "relativsaetze",
+    "level": "B1",
+    "title": {
+      "darija": "الجمل الموصولة",
+      "arabic": "الجمل الموصولة",
+      "french": "Les relatives",
+      "german": "Relativsätze"
+    },
+    "summary": {
+      "darija": "6 أسئلة: der، den، dem، in der",
+      "arabic": "6 أسئلة: der، den، dem، in der",
+      "french": "6 questions : der, den, dem, in der",
+      "german": "6 Fragen: der, den, dem, in der"
+    },
+    "note": {
+      "darija": "تذكير: الجنس من الاسم قبلو، والحالة من دورو فالجملة الفرعية. Akkusativ مذكر: den. Dativ: dem/der/denen. الفعل فالآخر.",
+      "arabic": "تذكير: الجنس من الاسم السابق، والحالة من دوره في الجملة الفرعية. Akkusativ مذكر: den. Dativ: dem/der/denen. الفعل في الآخر.",
+      "french": "Rappel : le genre vient du nom précédent, le cas de son rôle dans la relative. Accusatif masculin : den. Datif : dem/der/denen. Verbe en fin de phrase.",
+      "german": "Merke: Genus vom Bezugswort, Kasus aus dem Nebensatz: der/den/dem; die/der; das/dem; denen."
+    },
+    "questions": [
+      { "q": "Der Mann, ___ neben mir wohnt, ist nett.", "o": ["der", "den", "dem"], "a": 0 },
+      { "q": "Die Frau, ___ dort arbeitet, ist meine Lehrerin.", "o": ["die", "der", "den"], "a": 0 },
+      { "q": "Das Kind, ___ spielt, ist mein Neffe.", "o": ["das", "dem", "der"], "a": 0 },
+      { "q": "Der Film, ___ ich gesehen habe, war toll.", "o": ["der", "den", "dem"], "a": 1 },
+      { "q": "Der Mann, ___ ich helfe, ist alt.", "o": ["der", "den", "dem"], "a": 2 },
+      { "q": "Das ist die Stadt, in ___ ich wohne.", "o": ["der", "die", "dem"], "a": 0 }
+    ]
+  }
+]

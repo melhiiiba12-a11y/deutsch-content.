@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t14",
+    "level": "B1",
+    "title": {
+      "darija": "خدمة جديدة",
+      "arabic": "وظيفة جديدة",
+      "french": "Un nouvel emploi",
+      "german": "Ein neuer Job"
+    },
+    "de": "Nadia hat lange nach Arbeit gesucht. Letzte Woche wurde sie zu einem Gespräch eingeladen. Sie war nervös, aber das Gespräch lief gut. Der Chef sagte, dass sie viel Erfahrung hat. Wenn alles klappt, würde sie im Januar anfangen. Nadia ist sehr glücklich, denn sie wäre gern Ingenieurin in einer großen Firma.",
+    "ar": "بحثت نادية طويلاً عن عمل. الأسبوع الماضي دُعيت إلى مقابلة. كانت متوترة لكن المقابلة سارت بشكل جيد. قال المدير إن لديها خبرة كبيرة. إذا سار كل شيء على ما يرام فستبدأ في يناير. نادية سعيدة جداً لأنها تتمنى أن تكون مهندسة في شركة كبيرة.",
+    "fr": "Nadia a longtemps cherché du travail. La semaine dernière, elle a été invitée à un entretien. Elle était nerveuse, mais l’entretien s’est bien passé. Le directeur a dit qu’elle avait beaucoup d’expérience. Si tout se passe bien, elle commencerait en janvier. Nadia est très heureuse, car elle aimerait être ingénieure dans une grande entreprise.",
+    "vocab": [
+      { "de": "das Gespräch", "ar": "مقابلة، حديث", "fr": "entretien" },
+      { "de": "die Erfahrung", "ar": "خبرة", "fr": "expérience" },
+      { "de": "nervös", "ar": "متوتر", "fr": "nerveux" },
+      { "de": "die Firma", "ar": "شركة", "fr": "entreprise" }
+    ],
+    "questions": [
+      { "q": "Wozu wurde Nadia eingeladen?", "o": ["zu einer Party", "zu einem Gespräch", "zu einem Kurs"], "a": 1 },
+      { "q": "Was sagte der Chef?", "o": ["Sie hat viel Erfahrung.", "Sie ist zu spät.", "Sie muss Deutsch lernen."], "a": 0 },
+      { "q": "Wann würde Nadia anfangen?", "o": ["im Januar", "im Mai", "im August"], "a": 0 }
+    ]
+  }
+]
