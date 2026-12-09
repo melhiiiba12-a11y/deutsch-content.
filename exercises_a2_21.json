@@ -1,0 +1,578 @@
+[
+ {
+  "id": "x_a2_perfekt",
+  "level": "A2",
+  "title": {
+   "darija": "Perfekt: Partizip II",
+   "arabic": "Perfekt: Partizip II",
+   "french": "Perfekt : Partizip II",
+   "german": "Perfekt: Partizip II"
+  },
+  "summary": {
+   "darija": "8 أسئلة: gelernt، gegangen، besucht...",
+   "arabic": "8 أسئلة: gelernt، gegangen، besucht...",
+   "french": "8 questions : gelernt, gegangen, besucht...",
+   "german": "8 Fragen: gelernt, gegangen, besucht ..."
+  },
+  "note": {
+   "darija": "تذكير: haben/sein + Partizip II. العادي ge-...-t، القوي ge-...-en، بلا ge مع be-/ver-، وsein مع الحركة (gegangen، gefahren، aufgestanden).",
+   "arabic": "تذكير: haben/sein + Partizip II. المنتظم ge-...-t، القوي ge-...-en، بلا ge مع be-/ver-، وsein مع الحركة (gegangen، gefahren، aufgestanden).",
+   "french": "Rappel : haben/sein + Partizip II. Régulier ge-...-t, fort ge-...-en, sans ge avec be-/ver-, et sein avec le mouvement (gegangen, gefahren, aufgestanden).",
+   "german": "Merke: haben/sein + Partizip II; ge-...-t / ge-...-en; kein ge bei be-/ver-; sein bei Bewegung."
+  },
+  "questions": [
+   {
+    "q": "Ich habe Tee ___. (trinken)",
+    "o": [
+     "getrunken",
+     "getrinkt",
+     "trinken"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir sind nach Hause ___. (gehen)",
+    "o": [
+     "gegangen",
+     "gegeht",
+     "gehen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie hat das Buch ___. (lesen)",
+    "o": [
+     "gelest",
+     "gelesen",
+     "lest"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Er ___ gestern nach Rabat gefahren.",
+    "o": [
+     "hat",
+     "ist",
+     "war"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Hast du schon ___? (frühstücken)",
+    "o": [
+     "gefrühstückt",
+     "frühstückt",
+     "gefrühstücken"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe meine Freunde ___. (besuchen)",
+    "o": [
+     "gebesucht",
+     "besucht",
+     "besuchen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Sie ___ um sieben Uhr aufgestanden.",
+    "o": [
+     "hat",
+     "ist",
+     "war"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wir haben die Rechnung ___. (bezahlen)",
+    "o": [
+     "bezahlt",
+     "gebezahlt",
+     "bezahlen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a2_praeteritum",
+  "level": "A2",
+  "title": {
+   "darija": "Präteritum",
+   "arabic": "Präteritum",
+   "french": "Präteritum",
+   "german": "Präteritum"
+  },
+  "summary": {
+   "darija": "8 أسئلة: war، hatte، konnte، musste...",
+   "arabic": "8 أسئلة: war، hatte، konnte، musste...",
+   "french": "8 questions : war, hatte, konnte, musste...",
+   "german": "8 Fragen: war, hatte, konnte, musste ..."
+  },
+  "note": {
+   "darija": "تذكير: war/warst/war/waren/wart/waren، hatte/hattest/hatte/hatten/hattet/hatten، konnte، musste، wollte (بلا Umlaut).",
+   "arabic": "تذكير: war/warst/war/waren/wart/waren، hatte/hattest/hatte/hatten/hattet/hatten، konnte، musste، wollte (بلا Umlaut).",
+   "french": "Rappel : war/warst/war/waren/wart/waren, hatte/hattest/hatte/hatten/hattet/hatten, konnte, musste, wollte (sans tréma).",
+   "german": "Merke: war, warst, waren, wart; hatte, hattest, hatten, hattet; konnte, musste, wollte."
+  },
+  "questions": [
+   {
+    "q": "Gestern ___ ich krank. (sein)",
+    "o": [
+     "war",
+     "wart",
+     "bin"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir ___ im Kino. (sein)",
+    "o": [
+     "waren",
+     "war",
+     "warst"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er ___ keine Zeit. (haben)",
+    "o": [
+     "hatte",
+     "hattest",
+     "habe"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ihr ___ Hunger. (haben)",
+    "o": [
+     "hattet",
+     "hatten",
+     "hatte"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich ___ nicht kommen. (können)",
+    "o": [
+     "konnte",
+     "kann",
+     "könnte"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie ___ früh aufstehen. (müssen)",
+    "o": [
+     "musste",
+     "muss",
+     "musst"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir ___ ins Kino gehen. (wollen)",
+    "o": [
+     "wollten",
+     "wollen",
+     "wollte"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du ___ gestern zu spät. (sein)",
+    "o": [
+     "warst",
+     "war",
+     "bist"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a2_adjektive",
+  "level": "A2",
+  "title": {
+   "darija": "نهايات الصفات",
+   "arabic": "نهايات الصفات",
+   "french": "Terminaisons des adjectifs",
+   "german": "Adjektivendungen"
+  },
+  "summary": {
+   "darija": "8 أسئلة: der neue، ein guter...",
+   "arabic": "8 أسئلة: der neue، ein guter...",
+   "french": "8 questions : der neue, ein guter...",
+   "german": "8 Fragen: der neue, ein guter ..."
+  },
+  "note": {
+   "darija": "تذكير: بعد der/die/das: -e (Nominativ، وAkk مؤنث/محايد) وإلا -en. بعد ein: -er/-e/-es فـ Nominativ، و-en للمذكر فـ Akkusativ. فـ Dativ والجمع: -en.",
+   "arabic": "تذكير: بعد der/die/das: -e (Nominativ، وAkk مؤنث/محايد) وإلا -en. بعد ein: -er/-e/-es في Nominativ، و-en للمذكر في Akkusativ. في Dativ والجمع: -en.",
+   "french": "Rappel : après der/die/das : -e (nominatif, et accusatif fém./neutre) sinon -en. Après ein : -er/-e/-es au nominatif, -en au masculin accusatif. Au datif et au pluriel : -en.",
+   "german": "Merke: nach der/die/das -e oder -en; nach ein: -er, -e, -es, Akk. m: -en; Dativ und Plural: -en."
+  },
+  "questions": [
+   {
+    "q": "Der ___ Lehrer ist nett. (neu)",
+    "o": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich kaufe den ___ Pullover. (rot)",
+    "o": [
+     "rote",
+     "roten",
+     "roter"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Das ist ein ___ Film. (gut)",
+    "o": [
+     "guter",
+     "gute",
+     "gutes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie hat eine ___ Wohnung. (schön)",
+    "o": [
+     "schöne",
+     "schönen",
+     "schönes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir haben ein ___ Kind. (klein)",
+    "o": [
+     "kleine",
+     "kleines",
+     "kleinen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich suche einen ___ Computer. (billig)",
+    "o": [
+     "billiger",
+     "billigen",
+     "billige"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Er wohnt in der ___ Stadt. (klein)",
+    "o": [
+     "kleine",
+     "kleinen",
+     "kleiner"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Die ___ Bücher sind teuer. (neu)",
+    "o": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "x_a2_wechsel",
+  "level": "A2",
+  "title": {
+   "darija": "Wo؟ Wohin؟ وDativ",
+   "arabic": "Wo؟ Wohin؟ وDativ",
+   "french": "Wo ? Wohin ? et datif",
+   "german": "Wo? Wohin? und Dativ"
+  },
+  "summary": {
+   "darija": "8 أسئلة: dem، den، der، mit، bei",
+   "arabic": "8 أسئلة: dem، den، der، mit، bei",
+   "french": "8 questions : dem, den, der, mit, bei",
+   "german": "8 Fragen: dem, den, der, mit, bei"
+  },
+  "note": {
+   "darija": "تذكير: Wo؟ ← Dativ (auf dem Tisch). Wohin؟ ← Akkusativ (auf den Tisch). mit، bei، von، zu، aus، nach دايماً Dativ.",
+   "arabic": "تذكير: Wo؟ ← Dativ (auf dem Tisch). Wohin؟ ← Akkusativ (auf den Tisch). mit، bei، von، zu، aus، nach دائماً Dativ.",
+   "french": "Rappel : Wo ? → datif (auf dem Tisch). Wohin ? → accusatif (auf den Tisch). mit, bei, von, zu, aus, nach : toujours datif.",
+   "german": "Merke: Wo? → Dativ, Wohin? → Akkusativ; mit, bei, von, zu, aus, nach + Dativ."
+  },
+  "questions": [
+   {
+    "q": "Das Buch liegt auf ___ Tisch.",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich lege das Buch auf ___ Tisch.",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wir gehen in ___ Park.",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wir sind in ___ Park.",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie hängt das Bild an ___ Wand. (wohin?)",
+    "o": [
+     "die",
+     "der",
+     "den"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Bild hängt an ___ Wand. (wo?)",
+    "o": [
+     "die",
+     "der",
+     "den"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich fahre mit ___ Bus.",
+    "o": [
+     "der",
+     "dem",
+     "den"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich wohne bei meinen ___.",
+    "o": [
+     "Eltern",
+     "Elternn",
+     "Elterns"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a2_nebensatz",
+  "level": "A2",
+  "title": {
+   "darija": "weil، dass، wenn، ob",
+   "arabic": "weil، dass، wenn، ob",
+   "french": "weil, dass, wenn, ob",
+   "german": "weil, dass, wenn, ob"
+  },
+  "summary": {
+   "darija": "8 أسئلة: الفعل فآخر الجملة الفرعية",
+   "arabic": "8 أسئلة: الفعل في آخر الجملة الفرعية",
+   "french": "8 questions : verbe en fin de subordonnée",
+   "german": "8 Fragen: Verb am Ende des Nebensatzes"
+  },
+  "note": {
+   "darija": "تذكير: weil = حيت، dass = أن، wenn = إلا/ملي، ob = إلا (سؤال غير مباشر). الفعل المصرّف فالأخر. وبعد wenn-Satz الجملة الرئيسية كتبدا بالفعل.",
+   "arabic": "تذكير: weil = لأن، dass = أنّ، wenn = إذا/عندما، ob = إن (سؤال غير مباشر). الفعل المصرَّف في الآخر. وبعد جملة wenn تبدأ الرئيسية بالفعل.",
+   "french": "Rappel : weil = parce que, dass = que, wenn = si/quand, ob = si (question indirecte). Verbe conjugué à la fin. Après une subordonnée en wenn, la principale commence par le verbe.",
+   "german": "Merke: weil, dass, wenn, ob – Verb am Ende; nach einem wenn-Satz steht das Verb zuerst."
+  },
+  "questions": [
+   {
+    "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+    "o": [
+     "weil",
+     "aber",
+     "oder"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich glaube, ___ er recht hat.",
+    "o": [
+     "weil",
+     "dass",
+     "wenn"
+    ],
+    "a": 1
+   },
+   {
+    "q": "___ ich Zeit habe, lese ich ein Buch.",
+    "o": [
+     "Wenn",
+     "Dass",
+     "Ob"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich weiß nicht, ___ er kommt.",
+    "o": [
+     "ob",
+     "weil",
+     "dass"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er kommt nicht, weil er ___ muss. (arbeiten)",
+    "o": [
+     "arbeiten",
+     "arbeitet",
+     "arbeite"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Es ist wichtig, ___ du jeden Tag lernst.",
+    "o": [
+     "weil",
+     "dass",
+     "wenn"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich lerne Deutsch, ___ ich in Deutschland arbeiten möchte.",
+    "o": [
+     "weil",
+     "denn",
+     "aber"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wenn es regnet, ___ ich zu Hause.",
+    "o": [
+     "bleibe",
+     "ich bleibe",
+     "bleiben"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a2_alltag",
+  "level": "A2",
+  "title": {
+   "darija": "مفردات الحياة اليومية",
+   "arabic": "مفردات الحياة اليومية",
+   "french": "Vocabulaire du quotidien",
+   "german": "Wortschatz: Alltag"
+  },
+  "summary": {
+   "darija": "8 أسئلة: الصحة، السفر، التسوق",
+   "arabic": "8 أسئلة: الصحة والسفر والتسوق",
+   "french": "8 questions : santé, voyage, achats",
+   "german": "8 Fragen: Gesundheit, Reise, Einkaufen"
+  },
+  "note": {
+   "darija": "تذكير: Arzt = طبيب، Fahrkarte = تذكرة، Supermarkt = سوبرماركت، Kasse = صندوق الدفع، Fundbüro = مكتب المفقودات، Verspätung = تأخر.",
+   "arabic": "تذكير: Arzt = طبيب، Fahrkarte = تذكرة، Supermarkt = سوبرماركت، Kasse = صندوق الدفع، Fundbüro = مكتب المفقودات، Verspätung = تأخر.",
+   "french": "Rappel : Arzt = médecin, Fahrkarte = billet, Supermarkt = supermarché, Kasse = caisse, Fundbüro = objets trouvés, Verspätung = retard.",
+   "german": "Merke: Arzt, Fahrkarte, Supermarkt, Kasse, Fundbüro, Verspätung."
+  },
+  "questions": [
+   {
+    "q": "Ich habe Fieber. Ich muss zum ___.",
+    "o": [
+     "Arzt",
+     "Bahnhof",
+     "Markt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich möchte eine ___ für den Zug kaufen.",
+    "o": [
+     "Fahrkarte",
+     "Tasche",
+     "Rechnung"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Im ___ kann man Brot und Milch kaufen.",
+    "o": [
+     "Supermarkt",
+     "Krankenhaus",
+     "Büro"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Mein Kopf tut ___.",
+    "o": [
+     "weh",
+     "gut",
+     "schön"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Zug hat Verspätung. Er kommt ___.",
+    "o": [
+     "früher",
+     "später",
+     "nie"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich zahle an der ___.",
+    "o": [
+     "Kasse",
+     "Küche",
+     "Haltestelle"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Gegenteil von teuer ist ___.",
+    "o": [
+     "billig",
+     "groß",
+     "neu"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe meine Tasche verloren. Ich gehe zum ___.",
+    "o": [
+     "Fundbüro",
+     "Friseur",
+     "Bäcker"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

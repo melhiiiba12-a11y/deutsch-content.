@@ -1,0 +1,386 @@
+[
+ {
+  "id": "n_a2_01",
+  "level": "A2",
+  "title": {
+   "darija": "الانتقال لشقة جديدة",
+   "arabic": "الانتقال إلى شقة جديدة",
+   "french": "Le déménagement",
+   "german": "Der Umzug"
+  },
+  "de": "Letzten Monat bin ich in eine neue Wohnung gezogen. Mein Bruder und meine Freunde haben mir geholfen. Wir haben die Möbel getragen und die Kisten ausgepackt. Danach haben wir Pizza bestellt und zusammen gegessen. Am Abend war ich müde, aber sehr glücklich. Die neue Wohnung gefällt mir sehr.",
+  "ar": "في الشهر الماضي انتقلت إلى شقة جديدة. ساعدني أخي وأصدقائي. حملنا الأثاث وأفرغنا الصناديق. بعد ذلك طلبنا بيتزا وأكلناها معاً. في المساء كنت متعباً لكن سعيداً جداً. الشقة الجديدة تعجبني كثيراً.",
+  "fr": "Le mois dernier, j’ai déménagé dans un nouvel appartement. Mon frère et mes amis m’ont aidé. Nous avons porté les meubles et déballé les cartons. Ensuite, nous avons commandé une pizza et mangé ensemble. Le soir, j’étais fatigué mais très heureux. Le nouvel appartement me plaît beaucoup.",
+  "vocab": [
+   {
+    "de": "umziehen",
+    "ar": "ينتقل (سكن)",
+    "fr": "déménager"
+   },
+   {
+    "de": "die Möbel",
+    "ar": "أثاث",
+    "fr": "meubles"
+   },
+   {
+    "de": "die Kiste",
+    "ar": "صندوق",
+    "fr": "carton"
+   },
+   {
+    "de": "bestellen",
+    "ar": "يطلب",
+    "fr": "commander"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wer hat beim Umzug geholfen?",
+    "o": [
+     "der Bruder und Freunde",
+     "die Eltern",
+     "die Nachbarn"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was haben sie nach der Arbeit gemacht?",
+    "o": [
+     "Sie haben Pizza gegessen.",
+     "Sie sind ins Kino gegangen.",
+     "Sie haben geschlafen."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie war die Person am Abend?",
+    "o": [
+     "traurig",
+     "müde, aber glücklich",
+     "krank"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "n_a2_02",
+  "level": "A2",
+  "title": {
+   "darija": "عطلة على البحر",
+   "arabic": "عطلة على البحر",
+   "french": "Vacances à la mer",
+   "german": "Urlaub am Meer"
+  },
+  "de": "Im Sommer sind wir nach Agadir gefahren. Wir haben eine Woche in einem kleinen Hotel gewohnt. Das Wetter war sehr schön, und wir sind jeden Tag am Strand gewesen. Mein Vater hat Fotos gemacht, und meine Schwester ist viel geschwommen. Am letzten Tag haben wir Fisch gegessen. Es war ein toller Urlaub.",
+  "ar": "في الصيف سافرنا إلى أكادير. سكنا أسبوعاً في فندق صغير. كان الطقس جميلاً جداً وكنا كل يوم على الشاطئ. التقط أبي الصور وسبحت أختي كثيراً. في اليوم الأخير أكلنا السمك. كانت عطلة رائعة.",
+  "fr": "En été, nous sommes allés à Agadir. Nous avons habité une semaine dans un petit hôtel. Le temps était très beau et nous étions tous les jours à la plage. Mon père a pris des photos et ma sœur a beaucoup nagé. Le dernier jour, nous avons mangé du poisson. C’étaient des vacances formidables.",
+  "vocab": [
+   {
+    "de": "der Strand",
+    "ar": "شاطئ",
+    "fr": "plage"
+   },
+   {
+    "de": "das Hotel",
+    "ar": "فندق",
+    "fr": "hôtel"
+   },
+   {
+    "de": "das Foto",
+    "ar": "صورة",
+    "fr": "photo"
+   },
+   {
+    "de": "schwimmen",
+    "ar": "يسبح",
+    "fr": "nager"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wohin sind sie gefahren?",
+    "o": [
+     "nach Agadir",
+     "nach Rabat",
+     "nach Fès"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie lange haben sie im Hotel gewohnt?",
+    "o": [
+     "drei Tage",
+     "eine Woche",
+     "einen Monat"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was haben sie am letzten Tag gegessen?",
+    "o": [
+     "Pizza",
+     "Fisch",
+     "Reis"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "n_a2_03",
+  "level": "A2",
+  "title": {
+   "darija": "فمكتب المفقودات",
+   "arabic": "في مكتب المفقودات",
+   "french": "Aux objets trouvés",
+   "german": "Im Fundbüro"
+  },
+  "de": "Gestern habe ich meine Tasche im Bus vergessen. Heute bin ich zum Fundbüro gegangen. Die Mitarbeiterin hat mich gefragt: Wie sieht Ihre Tasche aus? Ich habe gesagt: Sie ist schwarz und klein. Darin sind mein Handy und mein Portemonnaie. Zum Glück hat jemand die Tasche gefunden. Ich war sehr erleichtert.",
+  "ar": "أمس نسيت حقيبتي في الحافلة. اليوم ذهبت إلى مكتب المفقودات. سألتني الموظفة: كيف تبدو حقيبتك؟ قلت: إنها سوداء وصغيرة. فيها هاتفي ومحفظتي. لحسن الحظ وجدها شخص ما. شعرت بارتياح كبير.",
+  "fr": "Hier, j’ai oublié mon sac dans le bus. Aujourd’hui, je suis allé au bureau des objets trouvés. L’employée m’a demandé : à quoi ressemble votre sac ? J’ai dit : il est noir et petit. Dedans, il y a mon téléphone et mon portefeuille. Heureusement, quelqu’un a trouvé le sac. J’étais très soulagé.",
+  "vocab": [
+   {
+    "de": "das Fundbüro",
+    "ar": "مكتب المفقودات",
+    "fr": "objets trouvés"
+   },
+   {
+    "de": "vergessen",
+    "ar": "ينسى",
+    "fr": "oublier"
+   },
+   {
+    "de": "das Portemonnaie",
+    "ar": "محفظة",
+    "fr": "portefeuille"
+   },
+   {
+    "de": "erleichtert",
+    "ar": "مرتاح",
+    "fr": "soulagé"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo hat die Person die Tasche vergessen?",
+    "o": [
+     "im Zug",
+     "im Bus",
+     "im Café"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wie ist die Tasche?",
+    "o": [
+     "schwarz und klein",
+     "rot und groß",
+     "grün und klein"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was ist in der Tasche?",
+    "o": [
+     "Handy und Portemonnaie",
+     "Buch und Brot",
+     "Fahrkarte und Brille"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "n_a2_04",
+  "level": "A2",
+  "title": {
+   "darija": "دورة الألمانية",
+   "arabic": "دورة اللغة الألمانية",
+   "french": "Le cours d’allemand",
+   "german": "Der Deutschkurs"
+  },
+  "de": "Ich besuche seit drei Monaten einen Deutschkurs. Der Kurs findet dreimal pro Woche am Abend statt. Ich freue mich immer auf den Unterricht, weil die Lehrerin sehr nett ist. Manchmal ist die Grammatik schwierig, aber ich übe jeden Tag. Mein Ziel ist es, bald die Prüfung A2 zu machen, um in Deutschland zu arbeiten.",
+  "ar": "أحضر منذ ثلاثة أشهر دورة في اللغة الألمانية. تُعقد الدورة ثلاث مرات في الأسبوع في المساء. أتطلع دائماً إلى الدرس لأن المعلمة لطيفة جداً. أحياناً تكون القواعد صعبة لكنني أتمرن كل يوم. هدفي أن أجتاز قريباً امتحان A2 لأعمل في ألمانيا.",
+  "fr": "Je suis un cours d’allemand depuis trois mois. Le cours a lieu trois fois par semaine, le soir. Je me réjouis toujours d’aller en cours parce que la professeure est très gentille. Parfois la grammaire est difficile, mais je m’entraîne tous les jours. Mon objectif est de passer bientôt l’examen A2 pour travailler en Allemagne.",
+  "vocab": [
+   {
+    "de": "der Unterricht",
+    "ar": "حصة، درس",
+    "fr": "cours"
+   },
+   {
+    "de": "üben",
+    "ar": "يتمرن",
+    "fr": "s’entraîner"
+   },
+   {
+    "de": "das Ziel",
+    "ar": "هدف",
+    "fr": "objectif"
+   },
+   {
+    "de": "die Prüfung",
+    "ar": "امتحان",
+    "fr": "examen"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seit wann besucht die Person den Kurs?",
+    "o": [
+     "seit einem Monat",
+     "seit drei Monaten",
+     "seit einem Jahr"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wie oft findet der Kurs statt?",
+    "o": [
+     "einmal pro Woche",
+     "dreimal pro Woche",
+     "jeden Tag"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Warum möchte die Person die Prüfung machen?",
+    "o": [
+     "um in Deutschland zu arbeiten",
+     "um Urlaub zu machen",
+     "um umzuziehen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "n_a2_05",
+  "level": "A2",
+  "title": {
+   "darija": "البحث عن شقة",
+   "arabic": "البحث عن شقة",
+   "french": "À la recherche d’un appartement",
+   "german": "Wohnungssuche"
+  },
+  "de": "Familie Berger sucht eine neue Wohnung. Die alte Wohnung ist zu klein, weil sie zwei Kinder haben. Sie möchten eine größere Wohnung mit drei Zimmern und einem Balkon. Die erste Wohnung ist schön, aber teurer als die zweite. Die zweite Wohnung liegt näher an der Schule. Am Ende nehmen sie die zweite Wohnung, denn der Weg zur Schule ist kürzer.",
+  "ar": "تبحث عائلة بيرغر عن شقة جديدة. الشقة القديمة صغيرة جداً لأن لديهم طفلين. يريدون شقة أكبر بثلاث غرف وشرفة. الشقة الأولى جميلة لكنها أغلى من الثانية. الشقة الثانية أقرب إلى المدرسة. وفي النهاية يأخذون الثانية لأن الطريق إلى المدرسة أقصر.",
+  "fr": "La famille Berger cherche un nouvel appartement. L’ancien est trop petit parce qu’ils ont deux enfants. Ils veulent un appartement plus grand avec trois pièces et un balcon. Le premier appartement est beau, mais plus cher que le deuxième. Le deuxième est plus près de l’école. À la fin, ils prennent le deuxième, car le chemin de l’école est plus court.",
+  "vocab": [
+   {
+    "de": "die Wohnung",
+    "ar": "شقة",
+    "fr": "appartement"
+   },
+   {
+    "de": "teurer",
+    "ar": "أغلى",
+    "fr": "plus cher"
+   },
+   {
+    "de": "näher",
+    "ar": "أقرب",
+    "fr": "plus proche"
+   },
+   {
+    "de": "kürzer",
+    "ar": "أقصر",
+    "fr": "plus court"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum ist die alte Wohnung ein Problem?",
+    "o": [
+     "Sie ist zu klein.",
+     "Sie ist zu laut.",
+     "Sie ist zu teuer."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Welche Wohnung ist teurer?",
+    "o": [
+     "die erste",
+     "die zweite",
+     "beide gleich"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Warum nehmen sie die zweite Wohnung?",
+    "o": [
+     "Der Weg zur Schule ist kürzer.",
+     "Sie hat einen Garten.",
+     "Sie hat vier Zimmer."
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "n_a2_06",
+  "level": "A2",
+  "title": {
+   "darija": "دعوة",
+   "arabic": "دعوة",
+   "french": "Une invitation",
+   "german": "Eine Einladung"
+  },
+  "de": "Meine Freundin Nora hat mich zu ihrer Geburtstagsparty eingeladen. Die Party beginnt am Samstag um sieben Uhr. Ich habe lange überlegt, was ich schenken soll. Zuerst wollte ich ein Buch kaufen, aber dann habe ich mich für einen Schal entschieden. Ich freue mich sehr auf den Abend und hoffe, dass viele Freunde kommen.",
+  "ar": "دعتني صديقتي نورا إلى حفلة عيد ميلادها. تبدأ الحفلة يوم السبت في السابعة. فكرت طويلاً فيما سأهديها. في البداية أردت شراء كتاب لكنني قررت في النهاية إهداءها وشاحاً. أنا متحمس جداً للأمسية وآمل أن يحضر أصدقاء كثيرون.",
+  "fr": "Mon amie Nora m’a invité à sa fête d’anniversaire. La fête commence samedi à sept heures. J’ai longtemps réfléchi à ce que je devais offrir. D’abord, je voulais acheter un livre, mais ensuite j’ai choisi une écharpe. Je me réjouis beaucoup de la soirée et j’espère que beaucoup d’amis viendront.",
+  "vocab": [
+   {
+    "de": "einladen",
+    "ar": "يدعو",
+    "fr": "inviter"
+   },
+   {
+    "de": "das Geschenk",
+    "ar": "هدية",
+    "fr": "cadeau"
+   },
+   {
+    "de": "überlegen",
+    "ar": "يفكر",
+    "fr": "réfléchir"
+   },
+   {
+    "de": "sich entscheiden",
+    "ar": "يقرر",
+    "fr": "se décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann beginnt die Party?",
+    "o": [
+     "am Freitag um sieben",
+     "am Samstag um sieben",
+     "am Samstag um acht"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was wollte die Person zuerst schenken?",
+    "o": [
+     "einen Schal",
+     "ein Buch",
+     "Blumen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was hat die Person am Ende gewählt?",
+    "o": [
+     "ein Buch",
+     "einen Schal",
+     "Schuhe"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

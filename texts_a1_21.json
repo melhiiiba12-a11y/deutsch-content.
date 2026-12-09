@@ -1,0 +1,386 @@
+[
+ {
+  "id": "n_a1_01",
+  "level": "A1",
+  "title": {
+   "darija": "فالمدرسة",
+   "arabic": "في المدرسة",
+   "french": "À l’école",
+   "german": "In der Schule"
+  },
+  "de": "Ich bin Schüler. Ich gehe jeden Tag in die Schule. Die Schule beginnt um acht Uhr. Zuerst haben wir Mathe, dann Deutsch. In der Pause esse ich ein Brot und trinke Wasser. Um ein Uhr ist die Schule aus. Dann gehe ich nach Hause und mache meine Hausaufgaben.",
+  "ar": "أنا تلميذ. أذهب كل يوم إلى المدرسة. تبدأ المدرسة في الساعة الثامنة. أولاً عندنا رياضيات ثم ألمانية. في الاستراحة آكل خبزاً وأشرب ماءً. في الساعة الواحدة تنتهي المدرسة. ثم أعود إلى البيت وأقوم بواجباتي.",
+  "fr": "Je suis élève. Je vais à l’école tous les jours. L’école commence à huit heures. D’abord nous avons maths, puis allemand. À la récréation, je mange du pain et je bois de l’eau. À une heure, l’école est finie. Ensuite je rentre à la maison et je fais mes devoirs.",
+  "vocab": [
+   {
+    "de": "der Schüler",
+    "ar": "تلميذ",
+    "fr": "élève"
+   },
+   {
+    "de": "die Pause",
+    "ar": "استراحة",
+    "fr": "récréation"
+   },
+   {
+    "de": "die Hausaufgabe",
+    "ar": "واجب منزلي",
+    "fr": "devoir"
+   },
+   {
+    "de": "Mathe",
+    "ar": "رياضيات",
+    "fr": "maths"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann beginnt die Schule?",
+    "o": [
+     "um sieben Uhr",
+     "um acht Uhr",
+     "um neun Uhr"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was haben die Schüler zuerst?",
+    "o": [
+     "Deutsch",
+     "Mathe",
+     "Sport"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was macht der Schüler nach der Schule?",
+    "o": [
+     "Er geht ins Kino.",
+     "Er macht Hausaufgaben.",
+     "Er spielt Fußball."
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "n_a1_02",
+  "level": "A1",
+  "title": {
+   "darija": "فالسوبرماركت",
+   "arabic": "في السوبرماركت",
+   "french": "Au supermarché",
+   "german": "Im Supermarkt"
+  },
+  "de": "Anna geht in den Supermarkt. Sie braucht Milch, Eier und Reis. Die Milch kostet einen Euro, die Eier kosten zwei Euro. Der Reis kostet auch zwei Euro. An der Kasse bezahlt Anna fünf Euro. Sie sagt: Danke, schönen Tag noch!",
+  "ar": "تذهب آنا إلى السوبرماركت. تحتاج حليباً وبيضاً وأرزاً. يكلف الحليب يورو واحداً ويكلف البيض يورويْن. ويكلف الأرز أيضاً يورويْن. عند الصندوق تدفع آنا خمسة يورو. وتقول: شكراً، يوماً سعيداً!",
+  "fr": "Anna va au supermarché. Elle a besoin de lait, d’œufs et de riz. Le lait coûte un euro, les œufs coûtent deux euros. Le riz coûte aussi deux euros. À la caisse, Anna paie cinq euros. Elle dit : merci, bonne journée !",
+  "vocab": [
+   {
+    "de": "die Milch",
+    "ar": "حليب",
+    "fr": "lait"
+   },
+   {
+    "de": "das Ei",
+    "ar": "بيضة",
+    "fr": "œuf"
+   },
+   {
+    "de": "die Kasse",
+    "ar": "صندوق الدفع",
+    "fr": "caisse"
+   },
+   {
+    "de": "brauchen",
+    "ar": "يحتاج",
+    "fr": "avoir besoin de"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was braucht Anna?",
+    "o": [
+     "Milch, Eier und Reis",
+     "Brot und Käse",
+     "Fisch und Salat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie viel kosten die Eier?",
+    "o": [
+     "einen Euro",
+     "zwei Euro",
+     "fünf Euro"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wie viel bezahlt Anna?",
+    "o": [
+     "drei Euro",
+     "vier Euro",
+     "fünf Euro"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "n_a1_03",
+  "level": "A1",
+  "title": {
+   "darija": "فمحطة القطار",
+   "arabic": "في محطة القطار",
+   "french": "À la gare",
+   "german": "Am Bahnhof"
+  },
+  "de": "Karim steht am Bahnhof. Er möchte nach Köln fahren. Der Zug fährt um zehn Uhr fünfzehn von Gleis vier. Die Fahrkarte kostet fünfzehn Euro. Karim kauft die Fahrkarte am Automaten. Dann wartet er auf den Zug. Der Zug hat zehn Minuten Verspätung.",
+  "ar": "يقف كريم في محطة القطار. يريد السفر إلى كولونيا. يغادر القطار في الساعة العاشرة والربع من الرصيف الرابع. تكلف التذكرة خمسة عشر يورو. يشتري كريم التذكرة من الجهاز. ثم ينتظر القطار. القطار متأخر عشر دقائق.",
+  "fr": "Karim est à la gare. Il veut aller à Cologne. Le train part à dix heures quinze, voie quatre. Le billet coûte quinze euros. Karim achète le billet au distributeur. Ensuite il attend le train. Le train a dix minutes de retard.",
+  "vocab": [
+   {
+    "de": "der Bahnhof",
+    "ar": "محطة القطار",
+    "fr": "gare"
+   },
+   {
+    "de": "die Fahrkarte",
+    "ar": "تذكرة",
+    "fr": "billet"
+   },
+   {
+    "de": "das Gleis",
+    "ar": "رصيف",
+    "fr": "voie"
+   },
+   {
+    "de": "die Verspätung",
+    "ar": "تأخر",
+    "fr": "retard"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wohin möchte Karim fahren?",
+    "o": [
+     "nach Köln",
+     "nach Berlin",
+     "nach Hamburg"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Von welchem Gleis fährt der Zug?",
+    "o": [
+     "Gleis zwei",
+     "Gleis vier",
+     "Gleis zehn"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wie lange hat der Zug Verspätung?",
+    "o": [
+     "fünf Minuten",
+     "zehn Minuten",
+     "fünfzehn Minuten"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "n_a1_04",
+  "level": "A1",
+  "title": {
+   "darija": "هواياتي",
+   "arabic": "هواياتي",
+   "french": "Mes loisirs",
+   "german": "Meine Hobbys"
+  },
+  "de": "Ich heiße Laila und ich habe viele Hobbys. Am Montag spiele ich Tennis. Am Mittwoch gehe ich schwimmen. Am Wochenende lese ich gern Bücher und höre Musik. Mein Bruder spielt lieber Fußball. Wir sind oft zusammen im Park.",
+  "ar": "اسمي ليلى ولدي هوايات كثيرة. يوم الاثنين ألعب التنس. يوم الأربعاء أذهب للسباحة. في عطلة نهاية الأسبوع أحب قراءة الكتب والاستماع إلى الموسيقى. أخي يفضل لعب كرة القدم. نكون كثيراً معاً في الحديقة.",
+  "fr": "Je m’appelle Laila et j’ai beaucoup de loisirs. Le lundi, je joue au tennis. Le mercredi, je vais nager. Le week-end, j’aime lire des livres et écouter de la musique. Mon frère préfère jouer au football. Nous sommes souvent ensemble au parc.",
+  "vocab": [
+   {
+    "de": "das Hobby",
+    "ar": "هواية",
+    "fr": "loisir"
+   },
+   {
+    "de": "schwimmen",
+    "ar": "يسبح",
+    "fr": "nager"
+   },
+   {
+    "de": "die Musik",
+    "ar": "موسيقى",
+    "fr": "musique"
+   },
+   {
+    "de": "oft",
+    "ar": "غالباً",
+    "fr": "souvent"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was macht Laila am Montag?",
+    "o": [
+     "Sie spielt Tennis.",
+     "Sie geht schwimmen.",
+     "Sie liest."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was macht sie am Wochenende?",
+    "o": [
+     "Sie arbeitet.",
+     "Sie liest Bücher und hört Musik.",
+     "Sie spielt Fußball."
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was spielt ihr Bruder lieber?",
+    "o": [
+     "Tennis",
+     "Fußball",
+     "Karten"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "n_a1_05",
+  "level": "A1",
+  "title": {
+   "darija": "مكالمة هاتفية",
+   "arabic": "مكالمة هاتفية",
+   "french": "Un appel",
+   "german": "Ein Anruf"
+  },
+  "de": "Tom ruft Sara an. Er fragt: Hast du am Samstag Zeit? Sara sagt: Ja, ich habe Zeit. Tom möchte mit ihr ins Kino gehen. Der Film beginnt um acht Uhr. Sie treffen sich um halb acht vor dem Kino. Sara freut sich sehr.",
+  "ar": "يتصل توم بسارة. يسأل: هل عندك وقت يوم السبت؟ تقول سارة: نعم، عندي وقت. يريد توم أن يذهب معها إلى السينما. يبدأ الفيلم في الثامنة. يلتقيان في السابعة والنصف أمام السينما. سارة سعيدة جداً.",
+  "fr": "Tom appelle Sara. Il demande : as-tu du temps samedi ? Sara dit : oui, j’ai le temps. Tom voudrait aller au cinéma avec elle. Le film commence à huit heures. Ils se retrouvent à sept heures et demie devant le cinéma. Sara est très contente.",
+  "vocab": [
+   {
+    "de": "anrufen",
+    "ar": "يتصل",
+    "fr": "appeler"
+   },
+   {
+    "de": "das Kino",
+    "ar": "سينما",
+    "fr": "cinéma"
+   },
+   {
+    "de": "sich treffen",
+    "ar": "يلتقي",
+    "fr": "se retrouver"
+   },
+   {
+    "de": "sich freuen",
+    "ar": "يفرح",
+    "fr": "se réjouir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wen ruft Tom an?",
+    "o": [
+     "Sara",
+     "Anna",
+     "Laila"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wann beginnt der Film?",
+    "o": [
+     "um sieben Uhr",
+     "um halb acht",
+     "um acht Uhr"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Wo treffen sie sich?",
+    "o": [
+     "vor dem Kino",
+     "im Café",
+     "am Bahnhof"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "n_a1_06",
+  "level": "A1",
+  "title": {
+   "darija": "الفطور",
+   "arabic": "الفطور",
+   "french": "Le petit-déjeuner",
+   "german": "Das Frühstück"
+  },
+  "de": "Am Morgen frühstücke ich um halb acht. Ich esse Brot mit Butter und Marmelade. Mein Vater trinkt Kaffee, ich trinke Tee mit Milch. Meine Mutter isst ein Ei. Am Sonntag haben wir mehr Zeit und frühstücken zusammen. Das ist schön.",
+  "ar": "في الصباح أتناول الفطور في السابعة والنصف. آكل خبزاً بالزبدة والمربى. يشرب أبي القهوة وأشرب أنا الشاي بالحليب. وتأكل أمي بيضة. يوم الأحد يكون عندنا وقت أكثر ونتناول الفطور معاً. هذا جميل.",
+  "fr": "Le matin, je prends le petit-déjeuner à sept heures et demie. Je mange du pain avec du beurre et de la confiture. Mon père boit du café, je bois du thé au lait. Ma mère mange un œuf. Le dimanche, nous avons plus de temps et nous déjeunons ensemble. C’est agréable.",
+  "vocab": [
+   {
+    "de": "das Frühstück",
+    "ar": "فطور",
+    "fr": "petit-déjeuner"
+   },
+   {
+    "de": "die Butter",
+    "ar": "زبدة",
+    "fr": "beurre"
+   },
+   {
+    "de": "die Marmelade",
+    "ar": "مربى",
+    "fr": "confiture"
+   },
+   {
+    "de": "zusammen",
+    "ar": "معاً",
+    "fr": "ensemble"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann frühstückt die Person?",
+    "o": [
+     "um sieben Uhr",
+     "um halb acht",
+     "um acht Uhr"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was trinkt der Vater?",
+    "o": [
+     "Tee",
+     "Kaffee",
+     "Milch"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wann frühstückt die Familie zusammen?",
+    "o": [
+     "am Montag",
+     "am Sonntag",
+     "jeden Tag"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,578 @@
+[
+ {
+  "id": "x_a1_familie",
+  "level": "A1",
+  "title": {
+   "darija": "العائلة",
+   "arabic": "العائلة",
+   "french": "La famille",
+   "german": "Familie"
+  },
+  "summary": {
+   "darija": "8 أسئلة: Eltern، Onkel، Oma...",
+   "arabic": "8 أسئلة: Eltern، Onkel، Oma...",
+   "french": "8 questions : Eltern, Onkel, Oma...",
+   "german": "8 Fragen: Eltern, Onkel, Oma ..."
+  },
+  "note": {
+   "darija": "تذكير: Eltern = الوالدين، Geschwister = الإخوة والأخوات، Onkel/Tante = العم أو الخال/العمة أو الخالة، Oma/Opa = الجدة/الجد، Neffe = ابن الأخ، Cousine = بنت العم.",
+   "arabic": "تذكير: Eltern = الوالدان، Geschwister = الإخوة والأخوات، Onkel/Tante = العم أو الخال/العمة أو الخالة، Oma/Opa = الجدة/الجد، Neffe = ابن الأخ، Cousine = ابنة العم.",
+   "french": "Rappel : Eltern = parents, Geschwister = frères et sœurs, Onkel/Tante = oncle/tante, Oma/Opa = grand-mère/grand-père, Neffe = neveu, Cousine = cousine.",
+   "german": "Merke: Eltern, Geschwister, Onkel, Tante, Oma, Opa, Neffe, Cousine."
+  },
+  "questions": [
+   {
+    "q": "Der Bruder von meinem Vater ist mein ___.",
+    "o": [
+     "Onkel",
+     "Opa",
+     "Sohn"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Mutter von meiner Mutter ist meine ___.",
+    "o": [
+     "Tante",
+     "Oma",
+     "Schwester"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Mein Vater und meine Mutter sind meine ___.",
+    "o": [
+     "Eltern",
+     "Kinder",
+     "Geschwister"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Tochter von meiner Tante ist meine ___.",
+    "o": [
+     "Cousine",
+     "Oma",
+     "Mutter"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Mein Bruder und meine Schwester sind meine ___.",
+    "o": [
+     "Eltern",
+     "Geschwister",
+     "Freunde"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Der Sohn von meiner Schwester ist mein ___.",
+    "o": [
+     "Neffe",
+     "Onkel",
+     "Opa"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe zwei ___: einen Bruder und eine Schwester.",
+    "o": [
+     "Geschwister",
+     "Eltern",
+     "Großeltern"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Vater von meinem Vater ist mein ___.",
+    "o": [
+     "Opa",
+     "Onkel",
+     "Sohn"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a1_zahlen_zeit",
+  "level": "A1",
+  "title": {
+   "darija": "الأرقام والساعة",
+   "arabic": "الأرقام والساعة",
+   "french": "Nombres et heure",
+   "german": "Zahlen und Uhrzeit"
+  },
+  "summary": {
+   "darija": "8 أسئلة: الساعة والعمليات",
+   "arabic": "8 أسئلة: الساعة والعمليات",
+   "french": "8 questions : heure et calculs",
+   "german": "8 Fragen: Uhrzeit und Rechnen"
+  },
+  "note": {
+   "darija": "تذكير: Viertel nach = و ربع، Viertel vor = إلا ربع، halb neun = 8:30. am + نهار، um + ساعة.",
+   "arabic": "تذكير: Viertel nach = و ربع، Viertel vor = إلا ربع، halb neun = 8:30. am + اليوم، um + الساعة.",
+   "french": "Rappel : Viertel nach = et quart, Viertel vor = moins le quart, halb neun = 8 h 30. am + jour, um + heure.",
+   "german": "Merke: Viertel nach, Viertel vor, halb neun = 8:30; am + Tag, um + Uhrzeit."
+  },
+  "questions": [
+   {
+    "q": "7:15 Uhr = Es ist Viertel ___ sieben.",
+    "o": [
+     "nach",
+     "vor",
+     "halb"
+    ],
+    "a": 0
+   },
+   {
+    "q": "8:30 Uhr = Es ist ___ neun.",
+    "o": [
+     "halb",
+     "Viertel",
+     "nach"
+    ],
+    "a": 0
+   },
+   {
+    "q": "6:45 Uhr = Es ist Viertel ___ sieben.",
+    "o": [
+     "nach",
+     "vor",
+     "halb"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Drei plus vier ist ___.",
+    "o": [
+     "sechs",
+     "sieben",
+     "acht"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Zehn minus drei ist ___.",
+    "o": [
+     "sieben",
+     "sechs",
+     "acht"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Zahl nach neunzehn ist ___.",
+    "o": [
+     "zwanzig",
+     "achtzehn",
+     "siebzehn"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir essen ___ zwölf Uhr zu Mittag.",
+    "o": [
+     "um",
+     "in",
+     "am"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich stehe ___ Montag um sieben Uhr auf.",
+    "o": [
+     "im",
+     "am",
+     "um"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "x_a1_artikel_plural",
+  "level": "A1",
+  "title": {
+   "darija": "الأدوات والجمع",
+   "arabic": "الأدوات والجمع",
+   "french": "Articles et pluriel",
+   "german": "Artikel und Plural"
+  },
+  "summary": {
+   "darija": "8 أسئلة: der، die، das والجمع",
+   "arabic": "8 أسئلة: der، die، das والجمع",
+   "french": "8 questions : der, die, das et pluriel",
+   "german": "8 Fragen: der, die, das und Plural"
+  },
+  "note": {
+   "darija": "تذكير: der Tisch، die Tasche، das Auto. الجمع: Kinder، Bücher، Frauen، Tage. احفظ الاسم مع أداته وجمعه.",
+   "arabic": "تذكير: der Tisch، die Tasche، das Auto. الجمع: Kinder، Bücher، Frauen، Tage. احفظ الاسم مع أداته وجمعه.",
+   "french": "Rappel : der Tisch, die Tasche, das Auto. Pluriels : Kinder, Bücher, Frauen, Tage. Apprenez le nom avec son article et son pluriel.",
+   "german": "Merke: der Tisch, die Tasche, das Auto; Plural: Kinder, Bücher, Frauen, Tage."
+  },
+  "questions": [
+   {
+    "q": "___ Auto ist rot.",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "a": 2
+   },
+   {
+    "q": "___ Tasche ist neu.",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "a": 1
+   },
+   {
+    "q": "___ Tisch ist groß.",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ein Kind, zwei ___.",
+    "o": [
+     "Kinder",
+     "Kindes",
+     "Kinds"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ein Buch, drei ___.",
+    "o": [
+     "Buchs",
+     "Bücher",
+     "Buche"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Eine Frau, zwei ___.",
+    "o": [
+     "Fraus",
+     "Frauen",
+     "Fraue"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ein Tag, vier ___.",
+    "o": [
+     "Tage",
+     "Tags",
+     "Tägen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das ist ___ Apfel.",
+    "o": [
+     "ein",
+     "eine",
+     "einen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a1_verben",
+  "level": "A1",
+  "title": {
+   "darija": "الأفعال فالحاضر",
+   "arabic": "الأفعال في المضارع",
+   "french": "Verbes au présent",
+   "german": "Verben im Präsens"
+  },
+  "summary": {
+   "darija": "8 أسئلة: نهايات الأفعال",
+   "arabic": "8 أسئلة: نهايات الأفعال",
+   "french": "8 questions : terminaisons",
+   "german": "8 Fragen: Verbendungen"
+  },
+  "note": {
+   "darija": "تذكير: الجذر + e / st / t / en / t / en. أفعال شاذة: du liest، er fährt، ich bin.",
+   "arabic": "تذكير: الجذر + e / st / t / en / t / en. أفعال شاذة: du liest، er fährt، ich bin.",
+   "french": "Rappel : radical + e / st / t / en / t / en. Irréguliers : du liest, er fährt, ich bin.",
+   "german": "Merke: Stamm + e/st/t/en/t/en; unregelmäßig: du liest, er fährt, ich bin."
+  },
+  "questions": [
+   {
+    "q": "Ich ___ in Rabat. (wohnen)",
+    "o": [
+     "wohne",
+     "wohnst",
+     "wohnt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du ___ gern Tee. (trinken)",
+    "o": [
+     "trinke",
+     "trinkst",
+     "trinkt"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Er ___ jeden Tag Deutsch. (lernen)",
+    "o": [
+     "lerne",
+     "lernst",
+     "lernt"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Wir ___ um sieben Uhr. (frühstücken)",
+    "o": [
+     "frühstückt",
+     "frühstücken",
+     "frühstückst"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Du ___ ein Buch. (lesen)",
+    "o": [
+     "liest",
+     "lest",
+     "lesst"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er ___ nach Berlin. (fahren)",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahre"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ihr ___ Fußball. (spielen)",
+    "o": [
+     "spielen",
+     "spielt",
+     "spielst"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ich ___ Student. (sein)",
+    "o": [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "x_a1_fragen",
+  "level": "A1",
+  "title": {
+   "darija": "كلمات الاستفهام",
+   "arabic": "أدوات الاستفهام",
+   "french": "Mots interrogatifs",
+   "german": "Fragewörter"
+  },
+  "summary": {
+   "darija": "8 أسئلة: wie، wo، woher، wohin...",
+   "arabic": "8 أسئلة: wie، wo، woher، wohin...",
+   "french": "8 questions : wie, wo, woher, wohin...",
+   "german": "8 Fragen: wie, wo, woher, wohin ..."
+  },
+  "note": {
+   "darija": "تذكير: wie = كيف، wo = أين، woher = من أين، wohin = إلى أين، wer = من، was = ماذا، wann = متى، warum = لماذا، wie viel = كم.",
+   "arabic": "تذكير: wie = كيف، wo = أين، woher = من أين، wohin = إلى أين، wer = من، was = ماذا، wann = متى، warum = لماذا، wie viel = كم.",
+   "french": "Rappel : wie = comment, wo = où, woher = d’où, wohin = vers où, wer = qui, was = quoi, wann = quand, warum = pourquoi, wie viel = combien.",
+   "german": "Merke: wie, wo, woher, wohin, wer, was, wann, warum, wie viel."
+  },
+  "questions": [
+   {
+    "q": "___ heißt du?",
+    "o": [
+     "Wie",
+     "Wo",
+     "Wann"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ wohnst du?",
+    "o": [
+     "Wie",
+     "Wo",
+     "Was"
+    ],
+    "a": 1
+   },
+   {
+    "q": "___ kommst du? – Aus Marokko.",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wann"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ gehst du? – Nach Hause.",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wer"
+    ],
+    "a": 1
+   },
+   {
+    "q": "___ ist das? – Das ist mein Bruder.",
+    "o": [
+     "Was",
+     "Wer",
+     "Wo"
+    ],
+    "a": 1
+   },
+   {
+    "q": "___ kostet das? – Zehn Euro.",
+    "o": [
+     "Wie viel",
+     "Wie viele",
+     "Wann"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ lernst du Deutsch? – Weil ich in Deutschland arbeiten möchte.",
+    "o": [
+     "Warum",
+     "Wann",
+     "Wie"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ beginnt der Kurs? – Um neun Uhr.",
+    "o": [
+     "Wo",
+     "Wann",
+     "Wer"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "x_a1_trennbar_modal",
+  "level": "A1",
+  "title": {
+   "darija": "الأفعال المنفصلة والمساعدة",
+   "arabic": "الأفعال المنفصلة والمساعدة",
+   "french": "Verbes séparables et modaux",
+   "german": "Trennbare und Modalverben"
+  },
+  "summary": {
+   "darija": "8 أسئلة: aufstehen، können، müssen...",
+   "arabic": "8 أسئلة: aufstehen، können، müssen...",
+   "french": "8 questions : aufstehen, können, müssen...",
+   "german": "8 Fragen: aufstehen, können, müssen ..."
+  },
+  "note": {
+   "darija": "تذكير: المنفصل: ich stehe auf. المساعد: ich kann / muss / will / möchte + Infinitiv فالأخر: ich muss aufstehen.",
+   "arabic": "تذكير: المنفصل: ich stehe auf. المساعد: ich kann / muss / will / möchte + Infinitiv في الآخر: ich muss aufstehen.",
+   "french": "Rappel : séparable : ich stehe auf. Modal : ich kann / muss / will / möchte + infinitif à la fin : ich muss aufstehen.",
+   "german": "Merke: trennbar: ich stehe auf. Modalverb + Infinitiv am Ende: ich muss aufstehen."
+  },
+  "questions": [
+   {
+    "q": "Ich stehe um sieben Uhr ___.",
+    "o": [
+     "auf",
+     "an",
+     "ein"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir kaufen heute ___.",
+    "o": [
+     "ein",
+     "auf",
+     "an"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er ruft mich ___.",
+    "o": [
+     "an",
+     "ein",
+     "auf"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich ___ gut schwimmen. (können)",
+    "o": [
+     "kann",
+     "kannst",
+     "können"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du ___ jetzt lernen. (müssen)",
+    "o": [
+     "muss",
+     "musst",
+     "müssen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wir ___ ins Kino gehen. (wollen)",
+    "o": [
+     "will",
+     "willst",
+     "wollen"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Ich ___ einen Kaffee. (möchten)",
+    "o": [
+     "möchte",
+     "möchtest",
+     "möchten"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er muss um sechs Uhr ___.",
+    "o": [
+     "aufstehen",
+     "aufsteht",
+     "steht auf"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]
