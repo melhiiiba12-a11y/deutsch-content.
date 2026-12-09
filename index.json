@@ -1,12 +1,1 @@
-{
-  "version": 3,
-  "files": [
-    "lessons_b1_01.json",
-    "texts_b1_01.json",
-    "exercises_b1_01.json",
-    "lessons_b1_02.json",
-    "texts_b1_02.json",
-    "exercises_b1_02.json",
-    "texts_b1_03.json"
-  ]
-}
+{"version":2,"files":["lessons_b1_01.json","texts_b1_01.json","exercises_b1_01.json","texts_a1_21.json","texts_a2_21.json","exercises_a1_21.json","exercises_a2_21.json"]}
